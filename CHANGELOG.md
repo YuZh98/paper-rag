@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- CI targets Python 3.12 only (deployed-service model) with pip caching; tests marked `integration` are excluded in CI.
+- Dependencies split into core (`requirements.txt`), ML (`requirements-ml.txt`), and eval (`requirements-eval.txt`) tiers with matching `make install-ml` / `make install-eval` targets.
+
+### Added
+- `.env.example` documenting required runtime secrets.
+
 <!--
 Keep-a-Changelog conventions:
   - Optional (author taste): some versions lead with a one-sentence summary

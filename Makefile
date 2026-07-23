@@ -1,4 +1,4 @@
-.PHONY: install test lint typecheck format coverage clean
+.PHONY: install install-ml install-eval test test-integration lint typecheck format coverage clean
 
 install:
 	python -m venv .venv
@@ -6,9 +6,18 @@ install:
 	. .venv/bin/activate && pip install -e .
 	. .venv/bin/activate && pre-commit install
 
+install-ml:
+	. .venv/bin/activate && pip install -r requirements-ml.txt
+
+install-eval:
+	. .venv/bin/activate && pip install -r requirements-eval.txt
+
 test:
-	. .venv/bin/activate && pytest tests/ -q
-	. .venv/bin/activate && pytest -W error::DeprecationWarning tests/ -q
+	. .venv/bin/activate && pytest -m "not integration" tests/ -q
+	. .venv/bin/activate && pytest -m "not integration" -W error::DeprecationWarning tests/ -q
+
+test-integration:
+	. .venv/bin/activate && pytest -m integration tests/ -q
 
 lint:
 	. .venv/bin/activate && ruff check .
@@ -20,7 +29,7 @@ format:
 	. .venv/bin/activate && ruff format .
 
 coverage:
-	. .venv/bin/activate && pytest --cov=src --cov-report=term-missing -q
+	. .venv/bin/activate && pytest -m "not integration" --cov=src --cov-report=term-missing -q
 	. .venv/bin/activate && coverage report
 
 clean:

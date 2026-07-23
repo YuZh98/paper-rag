@@ -1,0 +1,5 @@
+# Heavy ML dependencies: embeddings + cross-encoder reranker.
+# Not installed in CI (unit tests mock these); install locally via `make install-ml`
+# and in the serving Docker image.
+torch>=2.4,<3
+sentence-transformers>=3.1,<6

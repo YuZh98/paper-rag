@@ -1,0 +1,4 @@
+# Evaluation and observability deps: used by the eval/ pipeline and tracing,
+# not by the core service path. Install locally via `make install-eval`.
+ragas>=0.2,<1
+langfuse>=2,<4

@@ -1,1 +1,7 @@
-# Runtime dependencies — add as needed.
+# Core runtime — lightweight deps only; heavy ML deps live in requirements-ml.txt,
+# eval-only deps in requirements-eval.txt. CI installs core + dev only.
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+pydantic-settings>=2.5,<3
+psycopg[binary]>=3.2,<4
+httpx>=0.27,<1
