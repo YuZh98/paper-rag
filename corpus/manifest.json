@@ -1,0 +1,2432 @@
+[
+  {
+    "key": "AldousFill",
+    "entry_type": "book",
+    "title": "Reversible Markov Chains and Random Walks on Graphs",
+    "authors": [
+      "Aldous, David",
+      "Fill, James Allen"
+    ],
+    "year": "2002",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Bremaud1999",
+    "entry_type": "book",
+    "title": "Markov Chains: Gibbs Fields, Monte Carlo Simulation, and Queues",
+    "authors": [
+      "Br{\\'e}maud, Pierre"
+    ],
+    "year": "1999",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "ConnesKreimer1998",
+    "entry_type": "article",
+    "title": "Hopf Algebras, Renormalization and Noncommutative Geometry",
+    "authors": [
+      "Connes, Alain",
+      "Kreimer, Dirk"
+    ],
+    "year": "1998",
+    "venue": "Communications in Mathematical Physics",
+    "doi": null,
+    "arxiv_id": "hep-th/9808042",
+    "sources": [
+      "refs-survey"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "CoxLittleOShea",
+    "entry_type": "book",
+    "title": "Ideals, Varieties, and Algorithms",
+    "authors": [
+      "Cox, David A.",
+      "Little, John",
+      "O'Shea, Donal"
+    ],
+    "year": "2015",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Fulton1997",
+    "entry_type": "book",
+    "title": "Young Tableaux",
+    "authors": [
+      "Fulton, William"
+    ],
+    "year": "1997",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "GesselViennot1985",
+    "entry_type": "article",
+    "title": "Binomial Determinants, Paths, and Hook Length Formulae",
+    "authors": [
+      "Gessel, Ira",
+      "Viennot, G{\\'e}rard"
+    ],
+    "year": "1985",
+    "venue": "Advances in Mathematics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Grimmett2018",
+    "entry_type": "book",
+    "title": "Probability on Graphs",
+    "authors": [
+      "Grimmett, Geoffrey"
+    ],
+    "year": "2018",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "HolroydLyons",
+    "entry_type": "article",
+    "title": "The Laplacian and Dirac Operators on Critical Planar Graphs",
+    "authors": [
+      "Kenyon, Richard"
+    ],
+    "year": "2002",
+    "venue": "Inventiones Mathematicae",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "KemenySnell1976",
+    "entry_type": "book",
+    "title": "Finite Markov Chains",
+    "authors": [
+      "Kemeny, John G.",
+      "Snell, J. Laurie"
+    ],
+    "year": "1976",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Kirchhoff1847",
+    "entry_type": "article",
+    "title": "{\\\"U}ber die Aufl{\\\"o}sung der Gleichungen, auf welche man bei der Untersuchung der linearen Verteilung galvanischer Str{\\\"o}me gef{\\\"u}hrt wird",
+    "authors": [
+      "Kirchhoff, Gustav"
+    ],
+    "year": "1847",
+    "venue": "Annalen der Physik und Chemie",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Kollar1988",
+    "entry_type": "article",
+    "title": "Sharp Effective Nullstellensatz",
+    "authors": [
+      "Koll{\\'a}r, J{\\'a}nos"
+    ],
+    "year": "1988",
+    "venue": "Journal of the American Mathematical Society",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "LawlerLimic2010",
+    "entry_type": "book",
+    "title": "Random Walk: A Modern Introduction",
+    "authors": [
+      "Lawler, Gregory F.",
+      "Limic, Vlada"
+    ],
+    "year": "2010",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "LeightonRivest1983",
+    "entry_type": "techreport",
+    "title": "The {Markov} Chain Tree Theorem",
+    "authors": [
+      "Leighton, Frank Thomson",
+      "Rivest, Ronald L."
+    ],
+    "year": "1983",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Lindstrom1973",
+    "entry_type": "article",
+    "title": "On the Vector Representations of Induced Matroids",
+    "authors": [
+      "Lindstr{\\\"o}m, Bernt"
+    ],
+    "year": "1973",
+    "venue": "Bulletin of the London Mathematical Society",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Norris1997",
+    "entry_type": "book",
+    "title": "Markov Chains",
+    "authors": [
+      "Norris, James R."
+    ],
+    "year": "1997",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Stanley1972",
+    "entry_type": "article",
+    "title": "Ordered Structures and Partitions",
+    "authors": [
+      "Stanley, Richard P."
+    ],
+    "year": "1972",
+    "venue": "Memoirs of the American Mathematical Society",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Stanley1986",
+    "entry_type": "article",
+    "title": "Two Poset Polytopes",
+    "authors": [
+      "Stanley, Richard P."
+    ],
+    "year": "1986",
+    "venue": "Discrete \\& Computational Geometry",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "abbe2016",
+    "entry_type": "article",
+    "title": "Exact recovery in the stochastic block model",
+    "authors": [
+      "Abbe, Emmanuel",
+      "Bandeira, Afonso S.",
+      "Hall, Georgina"
+    ],
+    "year": "2016",
+    "venue": "{IEEE} Transactions on Information Theory",
+    "doi": "10.1109/TIT.2015.2490670",
+    "arxiv_id": "1405.3267",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "abbe2018",
+    "entry_type": "article",
+    "title": "Community detection and stochastic block models: recent developments",
+    "authors": [
+      "Abbe, Emmanuel"
+    ],
+    "year": "2018",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "abbe2020",
+    "entry_type": "article",
+    "title": "Entrywise eigenvector analysis of random matrices with low expected rank",
+    "authors": [
+      "Abbe, Emmanuel",
+      "Fan, Jianqing",
+      "Wang, Kaizheng",
+      "Zhong, Yiqiao"
+    ],
+    "year": "2020",
+    "venue": "Annals of Statistics",
+    "doi": "10.1214/19-AOS1854",
+    "arxiv_id": "1709.09565",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "abraham2008",
+    "entry_type": "inproceedings",
+    "title": "Nearly tight low stretch spanning trees",
+    "authors": [
+      "Abraham, Ittai",
+      "Bartal, Yair",
+      "Neiman, Ofer"
+    ],
+    "year": "2008",
+    "venue": "Proceedings of the 49th Annual {IEEE} Symposium on Foundations of Computer Science ({FOCS} 2008)",
+    "doi": "10.1109/FOCS.2008.62",
+    "arxiv_id": "0808.2017",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "agarwal2005",
+    "entry_type": "inproceedings",
+    "title": "Beyond pairwise clustering",
+    "authors": [
+      "Agarwal, Sameer",
+      "Lim, Jongwoo",
+      "Zelnik-Manor, Lihi",
+      "Perona, Pietro",
+      "Kriegman, David",
+      "Belongie, Serge"
+    ],
+    "year": "2005",
+    "venue": "2005 {IEEE} Computer Society Conference on Computer Vision and Pattern Recognition ({CVPR} 2005)",
+    "doi": "10.1109/CVPR.2005.89",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "agarwal2006",
+    "entry_type": "inproceedings",
+    "title": "Higher order learning with graphs",
+    "authors": [
+      "Agarwal, Sameer",
+      "Branson, Kristin",
+      "Belongie, Serge"
+    ],
+    "year": "2006",
+    "venue": "Proceedings of the 23rd International Conference on Machine Learning ({ICML} 2006)",
+    "doi": "10.1145/1143844.1143847",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "aldous1990",
+    "entry_type": "article",
+    "title": "The random walk construction of uniform spanning trees and uniform labelled trees",
+    "authors": [
+      "Aldous, David J."
+    ],
+    "year": "1990",
+    "venue": "{SIAM} Journal on Discrete Mathematics",
+    "doi": "10.1137/0403039",
+    "arxiv_id": null,
+    "sources": [
+      "references",
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "aleliunas1979",
+    "entry_type": "inproceedings",
+    "title": "Random walks, universal traversal sequences, and the complexity of maze problems",
+    "authors": [
+      "Aleliunas, Romas",
+      "Karp, Richard M.",
+      "Lipton, Richard J.",
+      "Lov{\\'a}sz, L{\\'a}szl{\\'o}",
+      "Rackoff, Charles"
+    ],
+    "year": "1979",
+    "venue": "Proceedings of the 20th Annual {IEEE} Symposium on Foundations of Computer Science ({FOCS} 1979)",
+    "doi": "10.1109/SFCS.1979.34",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "alon1985",
+    "entry_type": "article",
+    "title": "{$\\lambda_1$}, isoperimetric inequalities for graphs, and superconcentrators",
+    "authors": [
+      "Alon, Noga",
+      "Milman, V. D."
+    ],
+    "year": "1985",
+    "venue": "Journal of Combinatorial Theory, Series B",
+    "doi": "10.1016/0095-8956(85)90092-9",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "alon1986",
+    "entry_type": "article",
+    "title": "Eigenvalues and expanders",
+    "authors": [
+      "Alon, Noga"
+    ],
+    "year": "1986",
+    "venue": "Combinatorica",
+    "doi": "10.1007/BF02579166",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "alon1995",
+    "entry_type": "article",
+    "title": "A graph-theoretic game and its application to the $k$-server problem",
+    "authors": [
+      "Alon, Noga",
+      "Karp, Richard M.",
+      "Peleg, David",
+      "West, Douglas B."
+    ],
+    "year": "1995",
+    "venue": "{SIAM} Journal on Computing",
+    "doi": "10.1137/S0097539792224474",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "anantharam1989",
+    "entry_type": "article",
+    "title": "A proof of the {M}arkov chain tree theorem",
+    "authors": [
+      "Anantharam, Venkat",
+      "Tsoucas, Pantelis"
+    ],
+    "year": "1989",
+    "venue": "Statistics \\& Probability Letters",
+    "doi": "10.1016/0167-7152(89)90016-3",
+    "arxiv_id": null,
+    "sources": [
+      "references",
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "anari2024",
+    "entry_type": "article",
+    "title": "Log-concave polynomials {II}: high-dimensional walks and an {FPRAS} for counting bases of a matroid",
+    "authors": [
+      "Anari, Nima",
+      "Liu, Kuikui",
+      "Oveis Gharan, Shayan",
+      "Vinzant, Cynthia"
+    ],
+    "year": "2024",
+    "venue": "Annals of Mathematics",
+    "doi": "10.4007/annals.2024.199.1.4",
+    "arxiv_id": "1811.01816",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "anderson1985",
+    "entry_type": "article",
+    "title": "Eigenvalues of the {L}aplacian of a graph",
+    "authors": [
+      "Anderson, Jr., William N.",
+      "Morley, Thomas D."
+    ],
+    "year": "1985",
+    "venue": "Linear and Multilinear Algebra",
+    "doi": "10.1080/03081088508817681",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "bai2010",
+    "entry_type": "book",
+    "title": "Spectral Analysis of Large Dimensional Random Matrices",
+    "authors": [
+      "Bai, Zhidong",
+      "Silverstein, Jack W."
+    ],
+    "year": "2010",
+    "venue": null,
+    "doi": "10.1007/978-1-4419-0661-8",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "bandeira2023",
+    "entry_type": "article",
+    "title": "Matrix concentration inequalities and free probability",
+    "authors": [
+      "Bandeira, Afonso S.",
+      "Boedihardjo, March T.",
+      "van Handel, Ramon"
+    ],
+    "year": "2023",
+    "venue": "Inventiones Mathematicae",
+    "doi": "10.1007/s00222-023-01204-6",
+    "arxiv_id": "2108.06312",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "banerjee2021",
+    "entry_type": "article",
+    "title": "On the spectrum of hypergraphs",
+    "authors": [
+      "Banerjee, Anirban"
+    ],
+    "year": "2021",
+    "venue": "Linear Algebra and its Applications",
+    "doi": "10.1016/j.laa.2020.01.012",
+    "arxiv_id": "1711.09356",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "bapat2010",
+    "entry_type": "book",
+    "title": "Graphs and Matrices",
+    "authors": [
+      "Bapat, Ravindra B."
+    ],
+    "year": "2010",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references",
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "batson2012",
+    "entry_type": "article",
+    "title": "Twice-{R}amanujan sparsifiers",
+    "authors": [
+      "Batson, Joshua D.",
+      "Spielman, Daniel A.",
+      "Srivastava, Nikhil"
+    ],
+    "year": "2012",
+    "venue": "{SIAM} Journal on Computing",
+    "doi": "10.1137/090772873",
+    "arxiv_id": "0808.0163",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "belkin2008",
+    "entry_type": "article",
+    "title": "Towards a theoretical foundation for {L}aplacian-based manifold methods",
+    "authors": [
+      "Belkin, Mikhail",
+      "Niyogi, Partha"
+    ],
+    "year": "2008",
+    "venue": "Journal of Computer and System Sciences",
+    "doi": "10.1016/j.jcss.2007.08.006",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "benczur1996",
+    "entry_type": "inproceedings",
+    "title": "Approximating $s$-$t$ minimum cuts in {$\\tilde{O}(n^2)$} time",
+    "authors": [
+      "Bencz{\\'u}r, Andr{\\'a}s A.",
+      "Karger, David R."
+    ],
+    "year": "1996",
+    "venue": "Proceedings of the 28th Annual {ACM} Symposium on Theory of Computing ({STOC} 1996)",
+    "doi": "10.1145/237814.237827",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "bilu2006",
+    "entry_type": "article",
+    "title": "Lifts, discrepancy and nearly optimal spectral gap",
+    "authors": [
+      "Bilu, Yonatan",
+      "Linial, Nathan"
+    ],
+    "year": "2006",
+    "venue": "Combinatorica",
+    "doi": "10.1007/s00493-006-0029-7",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "black2023",
+    "entry_type": "inproceedings",
+    "title": "Understanding oversquashing in {GNN}s through the lens of effective resistance",
+    "authors": [
+      "Black, Mitchell",
+      "Wan, Zhengchao",
+      "Nayyeri, Amir",
+      "Wang, Yusu"
+    ],
+    "year": "2023",
+    "venue": "Proceedings of the 40th International Conference on Machine Learning ({ICML} 2023)",
+    "doi": null,
+    "arxiv_id": "2302.06835",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "bondy2008",
+    "entry_type": "book",
+    "title": "Graph Theory",
+    "authors": [
+      "Bondy, J. A.",
+      "Murty, U. S. R."
+    ],
+    "year": "2008",
+    "venue": null,
+    "doi": "10.1007/978-3-662-53622-3",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "borchardt1860",
+    "entry_type": "article",
+    "title": "{Ueber eine Interpolationsformel f{\\\"u}r eine Art symmetrischer Functionen und {\\\"u}ber deren Anwendung}",
+    "authors": [
+      "Borchardt, Carl Wilhelm"
+    ],
+    "year": "1860",
+    "venue": "Abhandlungen der K{\\\"o}niglichen Akademie der Wissenschaften zu Berlin",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "bordenave2018",
+    "entry_type": "article",
+    "title": "Nonbacktracking spectrum of random graphs: community detection and nonregular {R}amanujan graphs",
+    "authors": [
+      "Bordenave, Charles",
+      "Lelarge, Marc",
+      "Massouli{\\'e}, Laurent"
+    ],
+    "year": "2018",
+    "venue": "Annals of Probability",
+    "doi": "10.1214/16-AOP1142",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "bordenave2020",
+    "entry_type": "article",
+    "title": "A new proof of {F}riedman's second eigenvalue theorem and its extension to random lifts",
+    "authors": [
+      "Bordenave, Charles"
+    ],
+    "year": "2020",
+    "venue": "Annales Scientifiques de l'{\\'E}cole Normale Sup{\\'e}rieure",
+    "doi": "10.24033/asens.2450",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "brightwell1991",
+    "entry_type": "article",
+    "title": "Counting linear extensions",
+    "authors": [
+      "Brightwell, Graham",
+      "Winkler, Peter"
+    ],
+    "year": "1991",
+    "venue": "Order",
+    "doi": "10.1007/BF00383444",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "broder1989",
+    "entry_type": "inproceedings",
+    "title": "Generating random spanning trees",
+    "authors": [
+      "Broder, Andrei Z."
+    ],
+    "year": "1989",
+    "venue": "Proceedings of the 30th Annual {IEEE} Symposium on Foundations of Computer Science ({FOCS} 1989)",
+    "doi": "10.1109/SFCS.1989.63516",
+    "arxiv_id": null,
+    "sources": [
+      "references",
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "burton1993",
+    "entry_type": "article",
+    "title": "Local characteristics, entropy and limit theorems for spanning trees and domino tilings via transfer-impedances",
+    "authors": [
+      "Burton, Robert",
+      "Pemantle, Robin"
+    ],
+    "year": "1993",
+    "venue": "Annals of Probability",
+    "doi": "10.1214/aop/1176989121",
+    "arxiv_id": "math/0404048",
+    "sources": [
+      "references",
+      "refs-survey"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "cartwright1956",
+    "entry_type": "article",
+    "title": "Structural balance: a generalization of {H}eider's theory",
+    "authors": [
+      "Cartwright, Dorwin",
+      "Harary, Frank"
+    ],
+    "year": "1956",
+    "venue": "Psychological Review",
+    "doi": "10.1037/h0046049",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "cayley1889",
+    "entry_type": "article",
+    "title": "A theorem on trees",
+    "authors": [
+      "Cayley, Arthur"
+    ],
+    "year": "1889",
+    "venue": "Quarterly Journal of Pure and Applied Mathematics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "chaiken1982",
+    "entry_type": "article",
+    "title": "A combinatorial proof of the all minors matrix tree theorem",
+    "authors": [
+      "Chaiken, Seth"
+    ],
+    "year": "1982",
+    "venue": "{SIAM} Journal on Algebraic and Discrete Methods",
+    "doi": "10.1137/0603033",
+    "arxiv_id": null,
+    "sources": [
+      "references",
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "chan2018",
+    "entry_type": "article",
+    "title": "Spectral properties of hypergraph {L}aplacian and approximation algorithms",
+    "authors": [
+      "Chan, T-H. Hubert",
+      "Louis, Anand",
+      "Tang, Zhihao Gavin",
+      "Zhang, Chenzi"
+    ],
+    "year": "2018",
+    "venue": "Journal of the {ACM}",
+    "doi": "10.1145/3178123",
+    "arxiv_id": "1605.01483",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "chandra1989",
+    "entry_type": "inproceedings",
+    "title": "The electrical resistance of a graph captures its commute and cover times",
+    "authors": [
+      "Chandra, Ashok K.",
+      "Raghavan, Prabhakar",
+      "Ruzzo, Walter L.",
+      "Smolensky, Roman",
+      "Tiwari, Prasoon"
+    ],
+    "year": "1989",
+    "venue": "Proceedings of the 21st Annual {ACM} Symposium on Theory of Computing ({STOC} 1989)",
+    "doi": "10.1145/73007.73062",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "cheeger1970",
+    "entry_type": "incollection",
+    "title": "A lower bound for the smallest eigenvalue of the {L}aplacian",
+    "authors": [
+      "Cheeger, Jeff"
+    ],
+    "year": "1970",
+    "venue": "Problems in Analysis: A Symposium in Honor of {S}alomon {B}ochner",
+    "doi": "10.1515/9781400869312-013",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "chen2025",
+    "entry_type": "article",
+    "title": "Maximum flow and minimum-cost flow in almost-linear time",
+    "authors": [
+      "Chen, Li",
+      "Kyng, Rasmus",
+      "Liu, Yang P.",
+      "Peng, Richard",
+      "{Probst Gutenberg}, Maximilian",
+      "Sachdeva, Sushant"
+    ],
+    "year": "2025",
+    "venue": "Journal of the {ACM}",
+    "doi": "10.1145/3728631",
+    "arxiv_id": "2203.00671",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "chung1993",
+    "entry_type": "incollection",
+    "title": "The {L}aplacian of a hypergraph",
+    "authors": [
+      "Chung, Fan R. K."
+    ],
+    "year": "1993",
+    "venue": "Expanding Graphs: Proceedings of a {DIMACS} Workshop, May 11--14, 1992",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "chung1997",
+    "entry_type": "book",
+    "title": "Spectral Graph Theory",
+    "authors": [
+      "Chung, Fan R. K."
+    ],
+    "year": "1997",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "chung2011",
+    "entry_type": "article",
+    "title": "On the spectra of general random graphs",
+    "authors": [
+      "Chung, Fan",
+      "Radcliffe, Mary"
+    ],
+    "year": "2011",
+    "venue": "Electronic Journal of Combinatorics",
+    "doi": "10.37236/702",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "cohen2014",
+    "entry_type": "inproceedings",
+    "title": "Solving {SDD} linear systems in nearly {$m \\log^{1/2} n$} time",
+    "authors": [
+      "Cohen, Michael B.",
+      "Kyng, Rasmus",
+      "Miller, Gary L.",
+      "Pachocki, Jakub W.",
+      "Peng, Richard",
+      "Rao, Anup B.",
+      "Xu, Shen Chen"
+    ],
+    "year": "2014",
+    "venue": "Proceedings of the 46th Annual {ACM} Symposium on Theory of Computing ({STOC} 2014)",
+    "doi": "10.1145/2591796.2591833",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "cormen2009",
+    "entry_type": "book",
+    "title": "Introduction to Algorithms",
+    "authors": [
+      "Cormen, Thomas H.",
+      "Leiserson, Charles E.",
+      "Rivest, Ronald L.",
+      "Stein, Clifford"
+    ],
+    "year": "2009",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "cucuringu2016",
+    "entry_type": "article",
+    "title": "Sync-{R}ank: robust ranking, constrained ranking and rank aggregation via eigenvector and {SDP} synchronization",
+    "authors": [
+      "Cucuringu, Mihai"
+    ],
+    "year": "2016",
+    "venue": "{IEEE} Transactions on Network Science and Engineering",
+    "doi": "10.1109/TNSE.2016.2523761",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "cucuringu2019",
+    "entry_type": "inproceedings",
+    "title": "{SPONGE}: a generalized eigenproblem for clustering signed networks",
+    "authors": [
+      "Cucuringu, Mihai",
+      "Davies, Peter",
+      "Glielmo, Aldo",
+      "Tyagi, Hemant"
+    ],
+    "year": "2019",
+    "venue": "Proceedings of the 22nd International Conference on Artificial Intelligence and Statistics ({AISTATS} 2019)",
+    "doi": null,
+    "arxiv_id": "1904.08575",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "cucuringu2020",
+    "entry_type": "inproceedings",
+    "title": "Hermitian matrices for clustering directed graphs: insights and applications",
+    "authors": [
+      "Cucuringu, Mihai",
+      "Li, Huan",
+      "Sun, He",
+      "Zanetti, Luca"
+    ],
+    "year": "2020",
+    "venue": "Proceedings of the 23rd International Conference on Artificial Intelligence and Statistics ({AISTATS} 2020)",
+    "doi": null,
+    "arxiv_id": "1908.02096",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "cucuringu2021a",
+    "entry_type": "article",
+    "title": "An {MBO} scheme for clustering and semi-supervised clustering of signed networks",
+    "authors": [
+      "Cucuringu, Mihai",
+      "Pizzoferrato, Andrea",
+      "van Gennip, Yves"
+    ],
+    "year": "2021",
+    "venue": "Communications in Mathematical Sciences",
+    "doi": null,
+    "arxiv_id": "1901.03091",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "cucuringu2021b",
+    "entry_type": "article",
+    "title": "Regularized spectral methods for clustering signed networks",
+    "authors": [
+      "Cucuringu, Mihai",
+      "Singh, Apoorv Vikram",
+      "Sulem, D{\\'e}borah",
+      "Tyagi, Hemant"
+    ],
+    "year": "2021",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": "2011.01737",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "cvetkovic1995",
+    "entry_type": "book",
+    "title": "Spectra of Graphs",
+    "authors": [
+      "Cvetkovi{\\'c}, Drago{\\v s} M.",
+      "Doob, Michael",
+      "Sachs, Horst"
+    ],
+    "year": "1995",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "decelle2011",
+    "entry_type": "article",
+    "title": "Asymptotic analysis of the stochastic block model for modular networks and its algorithmic applications",
+    "authors": [
+      "Decelle, Aur{\\'e}lien",
+      "Krzakala, Florent",
+      "Moore, Cristopher",
+      "Zdeborov{\\'a}, Lenka"
+    ],
+    "year": "2011",
+    "venue": "Physical Review E",
+    "doi": "10.1103/PhysRevE.84.066106",
+    "arxiv_id": "1109.3041",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "derezinski2021",
+    "entry_type": "article",
+    "title": "Determinantal point processes in randomized numerical linear algebra",
+    "authors": [
+      "Derezi{\\'n}ski, Micha{\\l}",
+      "Mahoney, Michael W."
+    ],
+    "year": "2021",
+    "venue": "Notices of the American Mathematical Society",
+    "doi": "10.1090/noti2202",
+    "arxiv_id": "2005.03185",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "devriendt2022",
+    "entry_type": "article",
+    "title": "Discrete curvature on graphs from the effective resistance",
+    "authors": [
+      "Devriendt, Karel",
+      "Lambiotte, Renaud"
+    ],
+    "year": "2022",
+    "venue": "Journal of Physics: Complexity",
+    "doi": "10.1088/2632-072X/ac730d",
+    "arxiv_id": "2201.06385",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "dinur2022",
+    "entry_type": "inproceedings",
+    "title": "Locally testable codes with constant rate, distance, and locality",
+    "authors": [
+      "Dinur, Irit",
+      "Evra, Shai",
+      "Livne, Ron",
+      "Lubotzky, Alexander",
+      "Mozes, Shahar"
+    ],
+    "year": "2022",
+    "venue": "Proceedings of the 54th Annual {ACM} {SIGACT} Symposium on Theory of Computing ({STOC} 2022)",
+    "doi": "10.1145/3519935.3520024",
+    "arxiv_id": "2111.04808",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "dodziuk1984",
+    "entry_type": "article",
+    "title": "Difference equations, isoperimetric inequality and transience of certain random walks",
+    "authors": [
+      "Dodziuk, Jozef"
+    ],
+    "year": "1984",
+    "venue": "Transactions of the American Mathematical Society",
+    "doi": "10.1090/S0002-9947-1984-0743744-X",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "doyle1984",
+    "entry_type": "book",
+    "title": "Random Walks and Electric Networks",
+    "authors": [
+      "Doyle, Peter G.",
+      "Snell, J. Laurie"
+    ],
+    "year": "1984",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": "math/0001057",
+    "sources": [
+      "references",
+      "refs"
+    ],
+    "resolution": "bib"
+  },
+  {
+    "key": "erdos1959",
+    "entry_type": "article",
+    "title": "On random graphs {I}",
+    "authors": [
+      "Erd{\\H o}s, P{\\'a}l",
+      "R{\\'e}nyi, Alfr{\\'e}d"
+    ],
+    "year": "1959",
+    "venue": "Publicationes Mathematicae Debrecen",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "fanuel2018",
+    "entry_type": "article",
+    "title": "Magnetic eigenmaps for the visualization of directed networks",
+    "authors": [
+      "Fanuel, Micha{\\\"e}l",
+      "Ala{\\'i}z, Carlos M.",
+      "Fern{\\'a}ndez, {\\'A}ngela",
+      "Suykens, Johan A. K."
+    ],
+    "year": "2018",
+    "venue": "Applied and Computational Harmonic Analysis",
+    "doi": null,
+    "arxiv_id": "1606.08266",
+    "sources": [
+      "references"
+    ],
+    "resolution": "bib"
+  },
+  {
+    "key": "feder1992",
+    "entry_type": "inproceedings",
+    "title": "Balanced matroids",
+    "authors": [
+      "Feder, Tom{\\'a}s",
+      "Mihail, Milena"
+    ],
+    "year": "1992",
+    "venue": "Proceedings of the 24th Annual {ACM} Symposium on Theory of Computing ({STOC} 1992)",
+    "doi": "10.1145/129712.129716",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "fiedler1973",
+    "entry_type": "article",
+    "title": "Algebraic connectivity of graphs",
+    "authors": [
+      "Fiedler, Miroslav"
+    ],
+    "year": "1973",
+    "venue": "Czechoslovak Mathematical Journal",
+    "doi": "10.21136/CMJ.1973.101168",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "fiedler1975",
+    "entry_type": "article",
+    "title": "A property of eigenvectors of nonnegative symmetric matrices and its application to graph theory",
+    "authors": [
+      "Fiedler, Miroslav"
+    ],
+    "year": "1975",
+    "venue": "Czechoslovak Mathematical Journal",
+    "doi": "10.21136/CMJ.1975.101357",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "foster1949",
+    "entry_type": "incollection",
+    "title": "The average impedance of an electrical network",
+    "authors": [
+      "Foster, Ronald M."
+    ],
+    "year": "1949",
+    "venue": "Contributions to Applied Mechanics ({R}eissner Anniversary Volume)",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "friedman2008",
+    "entry_type": "article",
+    "title": "A proof of {A}lon's second eigenvalue conjecture and related problems",
+    "authors": [
+      "Friedman, Joel"
+    ],
+    "year": "2008",
+    "venue": "Memoirs of the American Mathematical Society",
+    "doi": "10.1090/memo/0910",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "furedi1981",
+    "entry_type": "article",
+    "title": "The eigenvalues of random symmetric matrices",
+    "authors": [
+      "F{\\\"u}redi, Zolt{\\'a}n",
+      "Koml{\\'o}s, J{\\'a}nos"
+    ],
+    "year": "1981",
+    "venue": "Combinatorica",
+    "doi": "10.1007/BF02579329",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "godsil2001",
+    "entry_type": "book",
+    "title": "Algebraic Graph Theory",
+    "authors": [
+      "Godsil, Chris",
+      "Royle, Gordon"
+    ],
+    "year": "2001",
+    "venue": null,
+    "doi": "10.1007/978-1-4613-0163-9",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "haemers1995",
+    "entry_type": "article",
+    "title": "Interlacing eigenvalues and graphs",
+    "authors": [
+      "Haemers, Willem H."
+    ],
+    "year": "1995",
+    "venue": "Linear Algebra and its Applications",
+    "doi": "10.1016/0024-3795(95)00199-2",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "harper1955",
+    "entry_type": "article",
+    "title": "Single band motion of conduction electrons in a uniform magnetic field",
+    "authors": [
+      "Harper, P. G."
+    ],
+    "year": "1955",
+    "venue": "Proceedings of the Physical Society. Section A",
+    "doi": "10.1088/0370-1298/68/10/304",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "hoory2006",
+    "entry_type": "article",
+    "title": "Expander graphs and their applications",
+    "authors": [
+      "Hoory, Shlomo",
+      "Linial, Nathan",
+      "Wigderson, Avi"
+    ],
+    "year": "2006",
+    "venue": "Bulletin of the American Mathematical Society",
+    "doi": "10.1090/S0273-0979-06-01126-8",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "horn2013",
+    "entry_type": "book",
+    "title": "Matrix Analysis",
+    "authors": [
+      "Horn, Roger A.",
+      "Johnson, Charles R."
+    ],
+    "year": "2013",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references",
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "hou2003",
+    "entry_type": "article",
+    "title": "On the {L}aplacian eigenvalues of signed graphs",
+    "authors": [
+      "Hou, Yaoping",
+      "Li, Jiongsheng",
+      "Pan, Yongliang"
+    ],
+    "year": "2003",
+    "venue": "Linear and Multilinear Algebra",
+    "doi": "10.1080/0308108031000053611",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "hou2005",
+    "entry_type": "article",
+    "title": "Bounds for the least {L}aplacian eigenvalue of a signed graph",
+    "authors": [
+      "Hou, Yaoping"
+    ],
+    "year": "2005",
+    "venue": "Acta Mathematica Sinica, English Series",
+    "doi": "10.1007/s10114-004-0437-9",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "jost2019",
+    "entry_type": "article",
+    "title": "Hypergraph {L}aplace operators for chemical reaction networks",
+    "authors": [
+      "Jost, J{\\\"u}rgen",
+      "Mulas, Raffaella"
+    ],
+    "year": "2019",
+    "venue": "Advances in Mathematics",
+    "doi": "10.1016/j.aim.2019.05.025",
+    "arxiv_id": "1804.01474",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "kirchhoff1847",
+    "entry_type": "article",
+    "title": "{Ueber die Aufl{\\\"o}sung der Gleichungen, auf welche man bei der Untersuchung der linearen Vertheilung galvanischer Str{\\\"o}me gef{\\\"u}hrt wird}",
+    "authors": [
+      "Kirchhoff, Gustav"
+    ],
+    "year": "1847",
+    "venue": "Annalen der Physik",
+    "doi": "10.1002/andp.18471481202",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "koutis2010",
+    "entry_type": "inproceedings",
+    "title": "Approaching optimality for solving {SDD} linear systems",
+    "authors": [
+      "Koutis, Ioannis",
+      "Miller, Gary L.",
+      "Peng, Richard"
+    ],
+    "year": "2010",
+    "venue": "Proceedings of the 51st Annual {IEEE} Symposium on Foundations of Computer Science ({FOCS} 2010)",
+    "doi": "10.1109/FOCS.2010.29",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "koutis2011",
+    "entry_type": "inproceedings",
+    "title": "A nearly-{$m \\log n$} time solver for {SDD} linear systems",
+    "authors": [
+      "Koutis, Ioannis",
+      "Miller, Gary L.",
+      "Peng, Richard"
+    ],
+    "year": "2011",
+    "venue": "Proceedings of the 52nd Annual {IEEE} Symposium on Foundations of Computer Science ({FOCS} 2011)",
+    "doi": "10.1109/FOCS.2011.85",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "kyng2016",
+    "entry_type": "inproceedings",
+    "title": "Approximate {G}aussian elimination for {L}aplacians: fast, sparse, and simple",
+    "authors": [
+      "Kyng, Rasmus",
+      "Sachdeva, Sushant"
+    ],
+    "year": "2016",
+    "venue": "Proceedings of the 57th Annual {IEEE} Symposium on Foundations of Computer Science ({FOCS} 2016)",
+    "doi": "10.1109/FOCS.2016.68",
+    "arxiv_id": "1605.02353",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "lawler1980",
+    "entry_type": "article",
+    "title": "A self-avoiding random walk",
+    "authors": [
+      "Lawler, Gregory F."
+    ],
+    "year": "1980",
+    "venue": "Duke Mathematical Journal",
+    "doi": "10.1215/S0012-7094-80-04741-9",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "le2017",
+    "entry_type": "article",
+    "title": "Concentration and regularization of random graphs",
+    "authors": [
+      "Le, Can M.",
+      "Levina, Elizaveta",
+      "Vershynin, Roman"
+    ],
+    "year": "2017",
+    "venue": "Random Structures \\& Algorithms",
+    "doi": "10.1002/rsa.20713",
+    "arxiv_id": "1506.00669",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "levin2017",
+    "entry_type": "book",
+    "title": "Markov Chains and Mixing Times",
+    "authors": [
+      "Levin, David A.",
+      "Peres, Yuval"
+    ],
+    "year": "2017",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references",
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "lieb1993",
+    "entry_type": "article",
+    "title": "Fluxes, {L}aplacians, and {K}asteleyn's theorem",
+    "authors": [
+      "Lieb, Elliott H.",
+      "Loss, Michael"
+    ],
+    "year": "1993",
+    "venue": "Duke Mathematical Journal",
+    "doi": "10.1215/S0012-7094-93-07114-1",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "loeffler2021",
+    "entry_type": "article",
+    "title": "Optimality of spectral clustering in the {G}aussian mixture model",
+    "authors": [
+      "L{\\\"o}ffler, Matthias",
+      "Zhang, Anderson Y.",
+      "Zhou, Harrison H."
+    ],
+    "year": "2021",
+    "venue": "Annals of Statistics",
+    "doi": "10.1214/20-AOS2044",
+    "arxiv_id": "1911.00538",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "louis2014",
+    "entry_type": "inproceedings",
+    "title": "Approximation algorithms for hypergraph small set expansion and small set vertex expansion",
+    "authors": [
+      "Louis, Anand",
+      "Makarychev, Yury"
+    ],
+    "year": "2014",
+    "venue": "Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques ({APPROX/RANDOM} 2014)",
+    "doi": "10.4230/LIPIcs.APPROX-RANDOM.2014.339",
+    "arxiv_id": "1404.4575",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "lu2013",
+    "entry_type": "article",
+    "title": "Spectra of edge-independent random graphs",
+    "authors": [
+      "Lu, Linyuan",
+      "Peng, Xing"
+    ],
+    "year": "2013",
+    "venue": "Electronic Journal of Combinatorics",
+    "doi": "10.37236/3576",
+    "arxiv_id": "1204.6207",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "lubotzky1988",
+    "entry_type": "article",
+    "title": "{R}amanujan graphs",
+    "authors": [
+      "Lubotzky, Alexander",
+      "Phillips, Ralph",
+      "Sarnak, Peter"
+    ],
+    "year": "1988",
+    "venue": "Combinatorica",
+    "doi": "10.1007/BF02126799",
+    "arxiv_id": "1711.06558",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "lubotzky1994",
+    "entry_type": "book",
+    "title": "Discrete Groups, Expanding Graphs and Invariant Measures",
+    "authors": [
+      "Lubotzky, Alexander"
+    ],
+    "year": "1994",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "lyons2016",
+    "entry_type": "book",
+    "title": "Probability on Trees and Networks",
+    "authors": [
+      "Lyons, Russell",
+      "Peres, Yuval"
+    ],
+    "year": "2016",
+    "venue": null,
+    "doi": "10.1017/9781316672815",
+    "arxiv_id": null,
+    "sources": [
+      "references",
+      "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "margulis1988",
+    "entry_type": "article",
+    "title": "Explicit group-theoretic constructions of combinatorial schemes and their applications in the construction of expanders and concentrators",
+    "authors": [
+      "Margulis, G. A."
+    ],
+    "year": "1988",
+    "venue": "Problemy Peredachi Informatsii",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "massoulie2014",
+    "entry_type": "inproceedings",
+    "title": "Community detection thresholds and the weak {R}amanujan property",
+    "authors": [
+      "Massouli{\\'e}, Laurent"
+    ],
+    "year": "2014",
+    "venue": "Proceedings of the 46th Annual {ACM} Symposium on Theory of Computing ({STOC} 2014)",
+    "doi": "10.1145/2591796.2591857",
+    "arxiv_id": "1311.3085",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "mohar1989",
+    "entry_type": "article",
+    "title": "Isoperimetric numbers of graphs",
+    "authors": [
+      "Mohar, Bojan"
+    ],
+    "year": "1989",
+    "venue": "Journal of Combinatorial Theory, Series B",
+    "doi": "10.1016/0095-8956(89)90029-4",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "mossel2015",
+    "entry_type": "article",
+    "title": "Reconstruction and estimation in the planted partition model",
+    "authors": [
+      "Mossel, Elchanan",
+      "Neeman, Joe",
+      "Sly, Allan"
+    ],
+    "year": "2015",
+    "venue": "Probability Theory and Related Fields",
+    "doi": "10.1007/s00440-014-0576-6",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "mossel2018",
+    "entry_type": "article",
+    "title": "A proof of the block model threshold conjecture",
+    "authors": [
+      "Mossel, Elchanan",
+      "Neeman, Joe",
+      "Sly, Allan"
+    ],
+    "year": "2018",
+    "venue": "Combinatorica",
+    "doi": "10.1007/s00493-016-3238-8",
+    "arxiv_id": "1311.4115",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "ng2002",
+    "entry_type": "incollection",
+    "title": "On spectral clustering: analysis and an algorithm",
+    "authors": [
+      "Ng, Andrew Y.",
+      "Jordan, Michael I.",
+      "Weiss, Yair"
+    ],
+    "year": "2002",
+    "venue": "Advances in Neural Information Processing Systems 14",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "oliveira2010",
+    "entry_type": "misc",
+    "title": "Concentration of the adjacency matrix and of the {L}aplacian in random graphs with independent edges",
+    "authors": [
+      "Oliveira, Roberto Imbuzeiro"
+    ],
+    "year": "2010",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": "0911.0600",
+    "sources": [
+      "references"
+    ],
+    "resolution": "bib"
+  },
+  {
+    "key": "ortega2018",
+    "entry_type": "article",
+    "title": "Graph signal processing: overview, challenges, and applications",
+    "authors": [
+      "Ortega, Antonio",
+      "Frossard, Pascal",
+      "Kova{\\v{c}}evi{\\'c}, Jelena",
+      "Moura, Jos{\\'e} M. F.",
+      "Vandergheynst, Pierre"
+    ],
+    "year": "2018",
+    "venue": "Proceedings of the {IEEE}",
+    "doi": "10.1109/JPROC.2018.2820126",
+    "arxiv_id": "1712.00468",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "pearl2009",
+    "entry_type": "book",
+    "title": "Causality: Models, Reasoning, and Inference",
+    "authors": [
+      "Pearl, Judea"
+    ],
+    "year": "2009",
+    "venue": null,
+    "doi": "10.1017/CBO9780511803161",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "pitman2018",
+    "entry_type": "article",
+    "title": "Tree formulas, mean first passage times and {K}emeny's constant of a {M}arkov chain",
+    "authors": [
+      "Pitman, Jim",
+      "Tang, Wenpin"
+    ],
+    "year": "2018",
+    "venue": "Bernoulli",
+    "doi": "10.3150/16-BEJ916",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "propp1998",
+    "entry_type": "article",
+    "title": "How to get a perfectly random sample from a generic {M}arkov chain and generate a random spanning tree of a directed graph",
+    "authors": [
+      "Propp, James Gary",
+      "Wilson, David Bruce"
+    ],
+    "year": "1998",
+    "venue": "Journal of Algorithms",
+    "doi": "10.1006/jagm.1997.0917",
+    "arxiv_id": null,
+    "sources": [
+      "references",
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "rodriguez2002",
+    "entry_type": "article",
+    "title": "On the {L}aplacian eigenvalues and metric parameters of hypergraphs",
+    "authors": [
+      "Rodr{\\'i}guez, J. A."
+    ],
+    "year": "2002",
+    "venue": "Linear and Multilinear Algebra",
+    "doi": "10.1080/03081080290011692",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "schild2018",
+    "entry_type": "inproceedings",
+    "title": "An almost-linear time algorithm for uniform random spanning tree generation",
+    "authors": [
+      "Schild, Aaron"
+    ],
+    "year": "2018",
+    "venue": "Proceedings of the 50th Annual {ACM} {SIGACT} Symposium on Theory of Computing ({STOC} 2018)",
+    "doi": "10.1145/3188745.3188852",
+    "arxiv_id": "1711.06455",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "shi2000",
+    "entry_type": "article",
+    "title": "Normalized cuts and image segmentation",
+    "authors": [
+      "Shi, Jianbo",
+      "Malik, Jitendra"
+    ],
+    "year": "2000",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "doi": "10.1109/34.868688",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "shubin1994",
+    "entry_type": "article",
+    "title": "Discrete magnetic {L}aplacian",
+    "authors": [
+      "Shubin, Mikhail A."
+    ],
+    "year": "1994",
+    "venue": "Communications in Mathematical Physics",
+    "doi": "10.1007/BF02101702",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "sinclair1989",
+    "entry_type": "article",
+    "title": "Approximate counting, uniform generation and rapidly mixing {M}arkov chains",
+    "authors": [
+      "Sinclair, Alistair",
+      "Jerrum, Mark"
+    ],
+    "year": "1989",
+    "venue": "Information and Computation",
+    "doi": "10.1016/0890-5401(89)90067-9",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "singer2006",
+    "entry_type": "article",
+    "title": "From graph to manifold {L}aplacian: the convergence rate",
+    "authors": [
+      "Singer, Amit"
+    ],
+    "year": "2006",
+    "venue": "Applied and Computational Harmonic Analysis",
+    "doi": "10.1016/j.acha.2006.03.004",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "smith1941",
+    "entry_type": "article",
+    "title": "On unicursal paths in a network of degree 4",
+    "authors": [
+      "Smith, C. A. B.",
+      "Tutte, W. T."
+    ],
+    "year": "1941",
+    "venue": "American Mathematical Monthly",
+    "doi": "10.1080/00029890.1941.11991103",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "spielman2004",
+    "entry_type": "inproceedings",
+    "title": "Nearly-linear time algorithms for graph partitioning, graph sparsification, and solving linear systems",
+    "authors": [
+      "Spielman, Daniel A.",
+      "Teng, Shang-Hua"
+    ],
+    "year": "2004",
+    "venue": "Proceedings of the 36th Annual {ACM} Symposium on Theory of Computing ({STOC} 2004)",
+    "doi": "10.1145/1007352.1007372",
+    "arxiv_id": "cs/0310051",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "spielman2010",
+    "entry_type": "incollection",
+    "title": "Algorithms, graph theory, and linear equations in {L}aplacian matrices",
+    "authors": [
+      "Spielman, Daniel A."
+    ],
+    "year": "2010",
+    "venue": "Proceedings of the International Congress of Mathematicians ({ICM}), Hyderabad 2010, Volume {IV}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "spielman2011",
+    "entry_type": "article",
+    "title": "Graph sparsification by effective resistances",
+    "authors": [
+      "Spielman, Daniel A.",
+      "Srivastava, Nikhil"
+    ],
+    "year": "2011",
+    "venue": "{SIAM} Journal on Computing",
+    "doi": "10.1137/080734029",
+    "arxiv_id": "0803.0929",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "spielman2014",
+    "entry_type": "article",
+    "title": "Nearly linear time algorithms for preconditioning and solving symmetric, diagonally dominant linear systems",
+    "authors": [
+      "Spielman, Daniel A.",
+      "Teng, Shang-Hua"
+    ],
+    "year": "2014",
+    "venue": "{SIAM} Journal on Matrix Analysis and Applications",
+    "doi": "10.1137/090771430",
+    "arxiv_id": "cs/0607105",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "spielman2019",
+    "entry_type": "misc",
+    "title": "Spectral and Algebraic Graph Theory",
+    "authors": [
+      "Spielman, Daniel A."
+    ],
+    "year": "2019",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "stanley1999",
+    "entry_type": "book",
+    "title": "Enumerative Combinatorics, Volume~2",
+    "authors": [
+      "Stanley, Richard P."
+    ],
+    "year": "1999",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "tam2024",
+    "entry_type": "misc",
+    "title": "Exact sampling of spanning trees via fast-forwarded random walks",
+    "authors": [
+      "Tam, Edric",
+      "Dunson, David B.",
+      "Duan, Leo L."
+    ],
+    "year": "2024",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": "2405.03096",
+    "sources": [
+      "references"
+    ],
+    "resolution": "bib"
+  },
+  {
+    "key": "tetali1991",
+    "entry_type": "article",
+    "title": "Random walks and the effective resistance of networks",
+    "authors": [
+      "Tetali, Prasad"
+    ],
+    "year": "1991",
+    "venue": "Journal of Theoretical Probability",
+    "doi": "10.1007/BF01046996",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "tropp2012",
+    "entry_type": "article",
+    "title": "User-friendly tail bounds for sums of random matrices",
+    "authors": [
+      "Tropp, Joel A."
+    ],
+    "year": "2012",
+    "venue": "Foundations of Computational Mathematics",
+    "doi": "10.1007/s10208-011-9099-z",
+    "arxiv_id": "1004.4389",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "tutte1948",
+    "entry_type": "article",
+    "title": "The dissection of equilateral triangles into equilateral triangles",
+    "authors": [
+      "Tutte, W. T."
+    ],
+    "year": "1948",
+    "venue": "Proceedings of the Cambridge Philosophical Society",
+    "doi": "10.1017/S030500410002449X",
+    "arxiv_id": null,
+    "sources": [
+      "references",
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "vanaardenne1951",
+    "entry_type": "article",
+    "title": "Circuits and trees in oriented linear graphs",
+    "authors": [
+      "van Aardenne-Ehrenfest, T.",
+      "de Bruijn, N. G."
+    ],
+    "year": "1951",
+    "venue": "Simon Stevin",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "vandenbrand2020",
+    "entry_type": "inproceedings",
+    "title": "Solving tall dense linear programs in nearly linear time",
+    "authors": [
+      "van den Brand, Jan",
+      "Lee, Yin Tat",
+      "Sidford, Aaron",
+      "Song, Zhao"
+    ],
+    "year": "2020",
+    "venue": "Proceedings of the 52nd Annual {ACM} {SIGACT} Symposium on Theory of Computing ({STOC} 2020)",
+    "doi": "10.1145/3357713.3384309",
+    "arxiv_id": "2002.02304",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "vishnoi2013",
+    "entry_type": "article",
+    "title": "{$Lx = b$}: {L}aplacian solvers and their algorithmic applications",
+    "authors": [
+      "Vishnoi, Nisheeth K."
+    ],
+    "year": "2013",
+    "venue": "Foundations and Trends in Theoretical Computer Science",
+    "doi": "10.1561/0400000054",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "vonluxburg2007",
+    "entry_type": "article",
+    "title": "A tutorial on spectral clustering",
+    "authors": [
+      "von Luxburg, Ulrike"
+    ],
+    "year": "2007",
+    "venue": "Statistics and Computing",
+    "doi": "10.1007/s11222-007-9033-z",
+    "arxiv_id": "0711.0189",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "wang2016",
+    "entry_type": "article",
+    "title": "Trend filtering on graphs",
+    "authors": [
+      "Wang, Yu-Xiang",
+      "Sharpnack, James",
+      "Smola, Alexander J.",
+      "Tibshirani, Ryan J."
+    ],
+    "year": "2016",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": "1410.7690",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "wigner1955",
+    "entry_type": "article",
+    "title": "Characteristic vectors of bordered matrices with infinite dimensions",
+    "authors": [
+      "Wigner, Eugene P."
+    ],
+    "year": "1955",
+    "venue": "Annals of Mathematics",
+    "doi": "10.2307/1970079",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "wilson1996",
+    "entry_type": "inproceedings",
+    "title": "Generating random spanning trees more quickly than the cover time",
+    "authors": [
+      "Wilson, David B."
+    ],
+    "year": "1996",
+    "venue": "Proceedings of the 28th Annual {ACM} Symposium on Theory of Computing ({STOC} 1996)",
+    "doi": "10.1145/237814.237880",
+    "arxiv_id": null,
+    "sources": [
+      "references",
+      "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "xu2024",
+    "entry_type": "article",
+    "title": "Normalized {L}aplacian eigenvalues of hypergraphs",
+    "authors": [
+      "Xu, Leyou",
+      "Zhou, Bo"
+    ],
+    "year": "2024",
+    "venue": "Graphs and Combinatorics",
+    "doi": "10.1007/s00373-024-02815-3",
+    "arxiv_id": "2303.13145",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "zaslavsky1982",
+    "entry_type": "article",
+    "title": "Signed graphs",
+    "authors": [
+      "Zaslavsky, Thomas"
+    ],
+    "year": "1982",
+    "venue": "Discrete Applied Mathematics",
+    "doi": "10.1016/0166-218X(82)90033-6",
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "zhang2021",
+    "entry_type": "inproceedings",
+    "title": "{MagNet}: a neural network for directed graphs",
+    "authors": [
+      "Zhang, Xitong",
+      "He, Yixuan",
+      "Brugnone, Nathan",
+      "Perlmutter, Michael",
+      "Hirn, Matthew"
+    ],
+    "year": "2021",
+    "venue": "Advances in Neural Information Processing Systems 34 ({NeurIPS} 2021)",
+    "doi": null,
+    "arxiv_id": "2102.11391",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "zhang2023",
+    "entry_type": "article",
+    "title": "Exact recovery in the general hypergraph stochastic block model",
+    "authors": [
+      "Zhang, Qiaosheng",
+      "Tan, Vincent Y. F."
+    ],
+    "year": "2023",
+    "venue": "{IEEE} Transactions on Information Theory",
+    "doi": "10.1109/TIT.2022.3205959",
+    "arxiv_id": "2105.04770",
+    "sources": [
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "zhou2006",
+    "entry_type": "inproceedings",
+    "title": "Learning with hypergraphs: clustering, classification, and embedding",
+    "authors": [
+      "Zhou, Dengyong",
+      "Huang, Jiayuan",
+      "Sch{\\\"o}lkopf, Bernhard"
+    ],
+    "year": "2006",
+    "venue": "Advances in Neural Information Processing Systems 19 ({NIPS} 2006)",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "references"
+    ],
+    "resolution": null
+  }
+]
