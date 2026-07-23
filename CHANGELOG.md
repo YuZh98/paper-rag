@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - `.env.example` documenting required runtime secrets.
+- `eval/golden.jsonl`: 25-item golden QA set (factual/theorem/method/synthesis/unanswerable) with verbatim source quotes; `eval/README.md` documents schema and design intent.
 
 <!--
 Keep-a-Changelog conventions:
