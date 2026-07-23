@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=72", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paper-rag"
+version = "0.1.0"
+description = "RAG service with retrieval and faithfulness evals over an arXiv citation corpus"
+authors = [{ name = "YuZh98", email = "105947169+YuZh98@users.noreply.github.com" }]
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+
+[project.urls]
+Homepage = "https://github.com/YuZh98/paper-rag"
+Repository = "https://github.com/YuZh98/paper-rag"
+Issues = "https://github.com/YuZh98/paper-rag/issues"
+Changelog = "https://github.com/YuZh98/paper-rag/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = [".venv", "__pycache__", "docs", "dist", "build"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.pyright]
+typeCheckingMode = "basic"
+pythonVersion = "3.11"
+include = ["src", "tests"]
+exclude = [".venv", "**/__pycache__", "docs", "dist", "build"]
+
+[tool.coverage.run]
+omit = [".venv/*", "docs/*", "tests/*", "conftest.py"]
+
+[tool.coverage.report]
+fail_under = 80  # Conservative default — raise toward 90+ as the project stabilizes.
+show_missing = true

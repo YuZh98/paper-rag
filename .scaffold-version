@@ -1,0 +1,6 @@
+# Provenance — DO NOT EDIT by hand.
+# This file records which scaffold version produced this project.
+# Future migration tooling reads it to identify pre-v(N) projects.
+manifest_version: 1
+scaffold_sha:     a1f656540ae1cc660ad18fb820d6c563da0d4728
+scaffolded_at:    2026-07-23T07:51:21Z
