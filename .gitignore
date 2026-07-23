@@ -54,3 +54,6 @@ secrets.json
 /docs/
 *.session.md
 .claude/
+
+# Fetched paper full texts (never committed)
+corpus/cache/
