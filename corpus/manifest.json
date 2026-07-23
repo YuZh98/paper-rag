@@ -1,5 +1,99 @@
 [
   {
+    "key": "10.1093/biomet/asac011",
+    "entry_type": "article",
+    "title": "{A Proximal Distance Algorithm for Likelihood-Based Sparse Covariance Estimation}",
+    "authors": [
+      "Xu, Jason",
+      "Lange, Kenneth"
+    ],
+    "year": "2022",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": "2109.04497",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "10.1214/19-EJS1563",
+    "entry_type": "article",
+    "title": "{Estimating the Spectral Gap of A Trace-Class Markov Operator}",
+    "authors": [
+      "Qian Qin",
+      "James P. Hobert",
+      "Kshitij Khare"
+    ],
+    "year": "2019",
+    "venue": "Electronic Journal of Statistics",
+    "doi": "10.1214/19-EJS1563",
+    "arxiv_id": "1704.00850",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "10.3150/16-BEJ810",
+    "entry_type": "article",
+    "title": "{The Geometric Foundations of Hamiltonian Monte Carlo}",
+    "authors": [
+      "Michael Betancourt",
+      "Simon Byrne",
+      "Sam Livingstone",
+      "Mark Girolami"
+    ],
+    "year": "2017",
+    "venue": "Bernoulli",
+    "doi": "10.3150/16-BEJ810",
+    "arxiv_id": "1410.5110",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "10.3150/20-BEJ1297",
+    "entry_type": "article",
+    "title": "{Is There an Analog of Nesterov Acceleration for Gradient-Based MCMC?}",
+    "authors": [
+      "Yi-An Ma",
+      "Niladri S. Chatterji",
+      "Xiang Cheng",
+      "Nicolas Flammarion",
+      "Peter L. Bartlett",
+      "Michael I. Jordan"
+    ],
+    "year": "2021",
+    "venue": "Bernoulli",
+    "doi": "10.3150/20-BEJ1297",
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Alamichel2024",
+    "entry_type": "article",
+    "title": "{B}ayesian Mixture Models (In)consistency for the Number of Clusters",
+    "authors": [
+      "Alamichel, Louise",
+      "Bystrova, Daria",
+      "Arbel, Julyan",
+      "Kon Kam King, Guillaume"
+    ],
+    "year": "2024",
+    "venue": "Scandinavian Journal of Statistics",
+    "doi": "10.1111/sjos.12739",
+    "arxiv_id": "2210.14201",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
     "key": "AldousFill",
     "entry_type": "book",
     "title": "Reversible Markov Chains and Random Walks on Graphs",
@@ -17,6 +111,114 @@
     "resolution": null
   },
   {
+    "key": "Ascolani2023",
+    "entry_type": "article",
+    "title": "Clustering Consistency with {D}irichlet Process Mixtures",
+    "authors": [
+      "Ascolani, Filippo",
+      "Lijoi, Antonio",
+      "Rebaudo, Giovanni",
+      "Zanella, Giacomo"
+    ],
+    "year": "2023",
+    "venue": "Biometrika",
+    "doi": "10.1093/biomet/asac051",
+    "arxiv_id": "2205.12924",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "BarryHartigan1992",
+    "entry_type": "article",
+    "title": "Product Partition Models for Change Point Problems",
+    "authors": [
+      "Barry, Daniel",
+      "Hartigan, J. A."
+    ],
+    "year": "1992",
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/aos/1176348521",
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "BeardwoodHaltonHammersley1959",
+    "entry_type": "article",
+    "title": "The shortest path through many points",
+    "authors": [
+      "Beardwood, Jillian",
+      "Halton, John H.",
+      "Hammersley, John M."
+    ],
+    "year": "1959",
+    "venue": "Mathematical Proceedings of the Cambridge Philosophical Society",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "BhattacharyyaSangMallick2025",
+    "entry_type": "article",
+    "title": "Constrained Clustering via {B}ayesian Constrained Random Graph Partitions",
+    "authors": [
+      "Bhattacharyya, Srijato",
+      "Sang, Huiyan",
+      "Mallick, Bani"
+    ],
+    "year": "2025",
+    "venue": "Bayesian Analysis",
+    "doi": "10.1214/25-BA1563",
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "BickelChen2009",
+    "entry_type": "article",
+    "title": "A Nonparametric View of Network Models and {N}ewman--{G}irvan and Other Modularities",
+    "authors": [
+      "Bickel, Peter J.",
+      "Chen, Aiyou"
+    ],
+    "year": "2009",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.0907096106",
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "BissiriHolmesWalker2016",
+    "entry_type": "article",
+    "title": "A General Framework for Updating Belief Distributions",
+    "authors": [
+      "Bissiri, P. G.",
+      "Holmes, C. C.",
+      "Walker, S. G."
+    ],
+    "year": "2016",
+    "venue": "Journal of the Royal Statistical Society: Series B",
+    "doi": "10.1111/rssb.12158",
+    "arxiv_id": "1306.6430",
+    "sources": [
+      "own-clustering",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
     "key": "Bremaud1999",
     "entry_type": "book",
     "title": "Markov Chains: Gibbs Fields, Monte Carlo Simulation, and Queues",
@@ -31,6 +233,92 @@
       "refs"
     ],
     "resolution": null
+  },
+  {
+    "key": "CaiCampbellBroderick2021",
+    "entry_type": "inproceedings",
+    "title": "Finite Mixture Models Do Not Reliably Learn the Number of Components",
+    "authors": [
+      "Cai, Diana",
+      "Campbell, Trevor",
+      "Broderick, Tamara"
+    ],
+    "year": "2021",
+    "venue": "Proceedings of the 38th International Conference on Machine Learning",
+    "doi": null,
+    "arxiv_id": "2007.04470",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "ChaikenKleitman1978",
+    "entry_type": "article",
+    "title": "Matrix Tree Theorems",
+    "authors": [
+      "Chaiken, Seth",
+      "Kleitman, Daniel J."
+    ],
+    "year": "1978",
+    "venue": "Journal of Combinatorial Theory, Series A",
+    "doi": "10.1016/0097-3165(78)90067-5",
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "ChandraCanaleDunson2023",
+    "entry_type": "article",
+    "title": "Escaping the Curse of Dimensionality in {B}ayesian Model-Based Clustering",
+    "authors": [
+      "Chandra, Noirrit Kiran",
+      "Canale, Antonio",
+      "Dunson, David B."
+    ],
+    "year": "2023",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": "2006.02700",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "ChaudhuriDasgupta2010",
+    "entry_type": "inproceedings",
+    "title": "Rates of Convergence for the Cluster Tree",
+    "authors": [
+      "Chaudhuri, Kamalika",
+      "Dasgupta, Sanjoy"
+    ],
+    "year": "2010",
+    "venue": "Advances in Neural Information Processing Systems 23",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Come2023",
+    "entry_type": "misc",
+    "title": "Bayesian Contiguity Constrained Clustering, Spanning Trees and Dendrograms",
+    "authors": [
+      "C\\^ome, Etienne"
+    ],
+    "year": "2023",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": "2302.12546",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "bib"
   },
   {
     "key": "ConnesKreimer1998",
@@ -68,6 +356,148 @@
     "resolution": null
   },
   {
+    "key": "DeBlasi2015",
+    "entry_type": "article",
+    "title": "Are {G}ibbs-Type Priors the Most Natural Generalization of the {D}irichlet Process?",
+    "authors": [
+      "De Blasi, Pierpaolo",
+      "Favaro, Stefano",
+      "Lijoi, Antonio",
+      "Mena, Ram\\'on H.",
+      "Pr\\\"unster, Igor",
+      "Ruggiero, Matteo"
+    ],
+    "year": "2015",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "doi": "10.1109/TPAMI.2013.217",
+    "arxiv_id": "1503.00163",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "DiaconisKK2008GibbsSE",
+    "entry_type": "article",
+    "title": "{Gibbs Sampling, Exponential Families and Orthogonal Polynomials}",
+    "authors": [
+      "Persi Diaconis",
+      "Kshitij Khare",
+      "Laurent Saloff-Coste"
+    ],
+    "year": "2008",
+    "venue": "Quality Engineering",
+    "doi": null,
+    "arxiv_id": "0808.3852",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "DuanDunson2021BDC",
+    "entry_type": "article",
+    "title": "Bayesian Distance Clustering",
+    "authors": [
+      "Duan, Leo L.",
+      "Dunson, David B."
+    ],
+    "year": "2021",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": "1810.08537",
+    "sources": [
+      "own-clustering",
+      "own-combinatorial"
+    ],
+    "resolution": "bib"
+  },
+  {
+    "key": "DuanDunson2023BST",
+    "entry_type": "article",
+    "title": "Bayesian Spanning Tree: Estimating the Backbone of the Dependence Graph",
+    "authors": [
+      "Duan, Leo L.",
+      "Dunson, David B."
+    ],
+    "year": "2023",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": "2106.16120",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "bib"
+  },
+  {
+    "key": "DuanRoy2024",
+    "entry_type": "article",
+    "title": "Spectral Clustering, {B}ayesian Spanning Forest, and Forest Process",
+    "authors": [
+      "Duan, Leo L.",
+      "Roy, Arkaprava"
+    ],
+    "year": "2024",
+    "venue": "Journal of the American Statistical Association",
+    "doi": "10.1080/01621459.2023.2250098",
+    "arxiv_id": "2202.00493",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "Dudley1999uniform",
+    "entry_type": "incollection",
+    "title": "{Introduction: Donsker’s Theorem, Metric Entropy, and Inequalities}",
+    "authors": [
+      "Dudley, R. M."
+    ],
+    "year": "1999",
+    "venue": "Uniform Central Limit Theorems",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "EscobarWest1995",
+    "entry_type": "article",
+    "title": "Bayesian Density Estimation and Inference Using Mixtures",
+    "authors": [
+      "Escobar, Michael D.",
+      "West, Mike"
+    ],
+    "year": "1995",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "FruhwirthSchnatter2021",
+    "entry_type": "article",
+    "title": "Generalized Mixtures of Finite Mixtures and Telescoping Sampling",
+    "authors": [
+      "Fr\\\"uhwirth-Schnatter, Sylvia",
+      "Malsiner-Walli, Gertraud",
+      "Gr\\\"un, Bettina"
+    ],
+    "year": "2021",
+    "venue": "Bayesian Analysis",
+    "doi": "10.1214/21-BA1294",
+    "arxiv_id": "2005.09918",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
     "key": "Fulton1997",
     "entry_type": "book",
     "title": "Young Tableaux",
@@ -82,6 +512,24 @@
       "refs-survey"
     ],
     "resolution": null
+  },
+  {
+    "key": "GengBhattacharyaPati2019",
+    "entry_type": "article",
+    "title": "Probabilistic Community Detection with Unknown Number of Communities",
+    "authors": [
+      "Geng, Junxian",
+      "Bhattacharya, Anirban",
+      "Pati, Debdeep"
+    ],
+    "year": "2019",
+    "venue": "Journal of the American Statistical Association",
+    "doi": "10.1080/01621459.2018.1458618",
+    "arxiv_id": "1602.08062",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
   },
   {
     "key": "GesselViennot1985",
@@ -117,6 +565,56 @@
     "resolution": null
   },
   {
+    "key": "GuhaHoNguyen2021",
+    "entry_type": "article",
+    "title": "On Posterior Contraction of Parameters and Interpretability in {B}ayesian Mixture Modeling",
+    "authors": [
+      "Guha, Aritra",
+      "Ho, Nhat",
+      "Nguyen, XuanLong"
+    ],
+    "year": "2021",
+    "venue": "Bernoulli",
+    "doi": "10.3150/20-BEJ1275",
+    "arxiv_id": "1901.05078",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "Hartigan1981",
+    "entry_type": "article",
+    "title": "Consistency of Single Linkage for High-Density Clusters",
+    "authors": [
+      "Hartigan, John A."
+    ],
+    "year": "1981",
+    "venue": "Journal of the American Statistical Association",
+    "doi": "10.1080/01621459.1981.10477658",
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Hartigan1990",
+    "entry_type": "article",
+    "title": "Partition Models",
+    "authors": [
+      "Hartigan, J. A."
+    ],
+    "year": "1990",
+    "venue": "Communications in Statistics -- Theory and Methods",
+    "doi": "10.1080/03610929008830345",
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
     "key": "HolroydLyons",
     "entry_type": "article",
     "title": "The Laplacian and Dirac Operators on Critical Planar Graphs",
@@ -131,6 +629,40 @@
       "refs-survey"
     ],
     "resolution": null
+  },
+  {
+    "key": "HuangSang2025",
+    "entry_type": "misc",
+    "title": "Consistent {B}ayesian Spatial Domain Partitioning Using Predictive Spanning Tree Methods",
+    "authors": [
+      "Huang, Kun",
+      "Sang, Huiyan"
+    ],
+    "year": "2025",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": "2508.08324",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "bib"
+  },
+  {
+    "key": "JiangTokdar2021",
+    "entry_type": "misc",
+    "title": "Consistent {B}ayesian Community Detection",
+    "authors": [
+      "Jiang, Sheng",
+      "Tokdar, Surya T."
+    ],
+    "year": "2021",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": "2101.06531",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "bib"
   },
   {
     "key": "KemenySnell1976",
@@ -166,6 +698,23 @@
     "resolution": null
   },
   {
+    "key": "KleijnvanWaaij2023",
+    "entry_type": "article",
+    "title": "Asymptotic Uncertainty Quantification for Communities in Sparse Planted Bi-Section Models",
+    "authors": [
+      "Kleijn, B. J. K.",
+      "van Waaij, J."
+    ],
+    "year": "2023",
+    "venue": "Journal of Statistical Planning and Inference",
+    "doi": "10.1016/j.jspi.2023.03.004",
+    "arxiv_id": "1810.09533",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
     "key": "Kollar1988",
     "entry_type": "article",
     "title": "Sharp Effective Nullstellensatz",
@@ -178,6 +727,23 @@
     "arxiv_id": null,
     "sources": [
       "refs-survey"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "LaurentMassart2000",
+    "entry_type": "article",
+    "title": "Adaptive Estimation of a Quadratic Functional by Model Selection",
+    "authors": [
+      "Laurent, B\\'eatrice",
+      "Massart, Pascal"
+    ],
+    "year": "2000",
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/aos/1015957395",
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
     ],
     "resolution": null
   },
@@ -232,6 +798,148 @@
     "resolution": null
   },
   {
+    "key": "LofflerZhangZhou2021",
+    "entry_type": "article",
+    "title": "Optimality of Spectral Clustering in the {G}aussian Mixture Model",
+    "authors": [
+      "L\\\"offler, Matthias",
+      "Zhang, Anderson Y.",
+      "Zhou, Harrison H."
+    ],
+    "year": "2021",
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/20-AOS2044",
+    "arxiv_id": "1911.00538",
+    "sources": [
+      "own-clustering",
+      "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "LuoSangMallick2021",
+    "entry_type": "article",
+    "title": "A {B}ayesian Contiguous Partitioning Method for Learning Clustered Latent Variables",
+    "authors": [
+      "Luo, Zhao Tang",
+      "Sang, Huiyan",
+      "Mallick, Bani"
+    ],
+    "year": "2021",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "MalsinerWalli2016",
+    "entry_type": "article",
+    "title": "Model-Based Clustering Based on Sparse Finite {G}aussian Mixtures",
+    "authors": [
+      "Malsiner-Walli, Gertraud",
+      "Fr\\\"uhwirth-Schnatter, Sylvia",
+      "Gr\\\"un, Bettina"
+    ],
+    "year": "2016",
+    "venue": "Statistics and Computing",
+    "doi": "10.1007/s11222-014-9500-2",
+    "arxiv_id": "1606.06828",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "Meyn1994geometricconvergence",
+    "entry_type": "article",
+    "title": "{Computable Bounds for Geometric Convergence Rates of Markov Chains}",
+    "authors": [
+      "Sean P. Meyn",
+      "R. L. Tweedie"
+    ],
+    "year": "1994",
+    "venue": "The Annals of Applied Probability",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "MillerDunson2019",
+    "entry_type": "article",
+    "title": "Robust {B}ayesian Inference via Coarsening",
+    "authors": [
+      "Miller, Jeffrey W.",
+      "Dunson, David B."
+    ],
+    "year": "2019",
+    "venue": "Journal of the American Statistical Association",
+    "doi": "10.1080/01621459.2018.1469995",
+    "arxiv_id": "1506.06101",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "MillerHarrison2013",
+    "entry_type": "inproceedings",
+    "title": "A Simple Example of {D}irichlet Process Mixture Inconsistency for the Number of Components",
+    "authors": [
+      "Miller, Jeffrey W.",
+      "Harrison, Matthew T."
+    ],
+    "year": "2013",
+    "venue": "Advances in Neural Information Processing Systems",
+    "doi": null,
+    "arxiv_id": "1301.2708",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "NgJordanWeiss2001",
+    "entry_type": "inproceedings",
+    "title": "On Spectral Clustering: Analysis and an Algorithm",
+    "authors": [
+      "Ng, Andrew Y.",
+      "Jordan, Michael I.",
+      "Weiss, Yair"
+    ],
+    "year": "2001",
+    "venue": "Advances in Neural Information Processing Systems",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering",
+      "own-combinatorial",
+      "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Nguyen2013",
+    "entry_type": "article",
+    "title": "Convergence of Latent Mixing Measures in Finite and Infinite Mixture Models",
+    "authors": [
+      "Nguyen, XuanLong"
+    ],
+    "year": "2013",
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/12-AOS1065",
+    "arxiv_id": "1109.3250",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
     "key": "Norris1997",
     "entry_type": "book",
     "title": "Markov Chains",
@@ -244,6 +952,138 @@
     "arxiv_id": null,
     "sources": [
       "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "OhnLin2023",
+    "entry_type": "article",
+    "title": "Optimal {B}ayesian Estimation of {G}aussian Mixtures with Growing Number of Components",
+    "authors": [
+      "Ohn, Ilsang",
+      "Lin, Lizhen"
+    ],
+    "year": "2023",
+    "venue": "Bernoulli",
+    "doi": "10.3150/22-BEJ1495",
+    "arxiv_id": "2007.09284",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "Pitman1995",
+    "entry_type": "article",
+    "title": "Exchangeable and Partially Exchangeable Random Partitions",
+    "authors": [
+      "Pitman, Jim"
+    ],
+    "year": "1995",
+    "venue": "Probability Theory and Related Fields",
+    "doi": "10.1007/BF01213386",
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "QuintanaIglesias2003",
+    "entry_type": "article",
+    "title": "{B}ayesian Clustering and Product Partition Models",
+    "authors": [
+      "Quintana, Fernando A.",
+      "Iglesias, Pilar L."
+    ],
+    "year": "2003",
+    "venue": "Journal of the Royal Statistical Society: Series B",
+    "doi": "10.1111/1467-9868.00402",
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Rosenthal1994MinorizationCA",
+    "entry_type": "article",
+    "title": "{Minorization Conditions and Convergence Rates for Markov Chain Monte Carlo}",
+    "authors": [
+      "Jeffrey S. Rosenthal"
+    ],
+    "year": "1994",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "RousseauMengersen2011",
+    "entry_type": "article",
+    "title": "Asymptotic Behaviour of the Posterior Distribution in Overfitted Mixture Models",
+    "authors": [
+      "Rousseau, Judith",
+      "Mengersen, Kerrie"
+    ],
+    "year": "2011",
+    "venue": "Journal of the Royal Statistical Society: Series B",
+    "doi": "10.1111/j.1467-9868.2011.00781.x",
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "RousseauSzabo2017",
+    "entry_type": "article",
+    "title": "Asymptotic Behaviour of the Empirical {B}ayes Posteriors Associated to Maximum Marginal Likelihood Estimator",
+    "authors": [
+      "Rousseau, Judith",
+      "Szab\\'o, Botond"
+    ],
+    "year": "2017",
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/16-AOS1469",
+    "arxiv_id": "1504.04814",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "Scott2015",
+    "entry_type": "book",
+    "title": "Multivariate Density Estimation: Theory, Practice, and Visualization",
+    "authors": [
+      "Scott, David W."
+    ],
+    "year": "2015",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Silverman1986",
+    "entry_type": "book",
+    "title": "Density Estimation for Statistics and Data Analysis",
+    "authors": [
+      "Silverman, Bernard W."
+    ],
+    "year": "1986",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
     ],
     "resolution": null
   },
@@ -278,6 +1118,165 @@
       "refs-survey"
     ],
     "resolution": null
+  },
+  {
+    "key": "Steele1988",
+    "entry_type": "article",
+    "title": "Growth rates of {E}uclidean minimal spanning trees with power weighted edges",
+    "authors": [
+      "Steele, J. Michael"
+    ],
+    "year": "1988",
+    "venue": "The Annals of Probability",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Toth2020Hamiltonian",
+    "entry_type": "inproceedings",
+    "title": "{Hamiltonian Generative Networks}",
+    "authors": [
+      "Peter Toth",
+      "Danilo J. Rezende",
+      "Andrew Jaegle",
+      "Sébastien Racanière",
+      "Aleksandar Botev",
+      "Irina Higgins"
+    ],
+    "year": "2020",
+    "venue": "{International Conference on Learning Representations}",
+    "doi": null,
+    "arxiv_id": "1909.13789",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "VankadaraEtAl2021",
+    "entry_type": "article",
+    "title": "Recovery Guarantees for Kernel-based Clustering under Non-parametric Mixture Models",
+    "authors": [
+      "Vankadara, Leena C.",
+      "Bordt, Sebastian",
+      "von Luxburg, Ulrike",
+      "Ghoshdastidar, Debarghya"
+    ],
+    "year": "2021",
+    "venue": "Proceedings of the 24th International Conference on Artificial\nIntelligence and Statistics (AISTATS)",
+    "doi": null,
+    "arxiv_id": "2110.09476",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "bib"
+  },
+  {
+    "key": "Wade2023",
+    "entry_type": "article",
+    "title": "Bayesian Cluster Analysis",
+    "authors": [
+      "Wade, Sara"
+    ],
+    "year": "2023",
+    "venue": "Philosophical Transactions of the Royal Society A",
+    "doi": "10.1098/rsta.2022.0149",
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "WadeGhahramani2018",
+    "entry_type": "article",
+    "title": "Bayesian Cluster Analysis: Point Estimation and Credible Balls",
+    "authors": [
+      "Wade, Sara",
+      "Ghahramani, Zoubin"
+    ],
+    "year": "2018",
+    "venue": "Bayesian Analysis",
+    "doi": "10.1214/17-BA1073",
+    "arxiv_id": "1505.03339",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "Wilhelm2010tmvtnormAP",
+    "entry_type": "article",
+    "title": "tmvtnorm: {A} {Package} for the {Truncated} {Multivariate} {Normal} {Distribution}",
+    "authors": [
+      "Wilhelm, Stefan",
+      "Manjunath, G., B."
+    ],
+    "year": "2010",
+    "venue": "The R Journal",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "Yukich1998",
+    "entry_type": "book",
+    "title": "Probability Theory of Classical {E}uclidean Optimization Problems",
+    "authors": [
+      "Yukich, Joseph E."
+    ],
+    "year": "1998",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "ZhaoLevinaZhu2012",
+    "entry_type": "article",
+    "title": "Consistency of Community Detection in Networks Under Degree-Corrected Stochastic Block Models",
+    "authors": [
+      "Zhao, Yunpeng",
+      "Levina, Elizaveta",
+      "Zhu, Ji"
+    ],
+    "year": "2012",
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/12-AOS1036",
+    "arxiv_id": "1110.3854",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "ZhengDuanRoy2025",
+    "entry_type": "misc",
+    "title": "Consistency of Graphical Model-based Clustering: Robust Clustering using {B}ayesian Spanning Forest",
+    "authors": [
+      "Zheng, Yu",
+      "Duan, Leo L.",
+      "Roy, Arkaprava"
+    ],
+    "year": "2025",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": "2409.19129",
+    "sources": [
+      "own-clustering",
+      "own-papers"
+    ],
+    "resolution": "bib"
   },
   {
     "key": "abbe2016",
@@ -390,6 +1389,43 @@
     "resolution": null
   },
   {
+    "key": "ainsworth2018oi",
+    "entry_type": "inproceedings",
+    "title": "{Oi-Vae: Output Interpretable VAEs for Nonlinear Group Factor Analysis}",
+    "authors": [
+      "Ainsworth, Samuel K",
+      "Foti, Nicholas J",
+      "Lee, Adrian KC",
+      "Fox, Emily B"
+    ],
+    "year": "2018",
+    "venue": "{International Conference on Machine Learning}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "albert1993bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Analysis of Binary and Polychotomous Response Data}",
+    "authors": [
+      "Albert, James H",
+      "Chib, Siddhartha"
+    ],
+    "year": "1993",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "aldous1990",
     "entry_type": "article",
     "title": "The random walk construction of uniform spanning trees and uniform labelled trees",
@@ -479,6 +1515,45 @@
     "resolution": null
   },
   {
+    "key": "amewou2003posterior",
+    "entry_type": "article",
+    "title": "{Posterior Consistency for Semi-Parametric Regression Problems}",
+    "authors": [
+      "Amewou-Atisso, Messan",
+      "Ghosal, Subhashis",
+      "Ghosh, Jayanta K.",
+      "Ramamoorthi, R.V."
+    ],
+    "year": "2003",
+    "venue": "Bernoulli",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "amiri2022generating",
+    "entry_type": "inproceedings",
+    "title": "{Generating Heavy-Tailed Synthetic Data with Normalizing Flows}",
+    "authors": [
+      "Amiri, Saba",
+      "Nalisnick, Eric",
+      "Belloum, Adam",
+      "Klous, Sander",
+      "Gommans, Leon"
+    ],
+    "year": "2022",
+    "venue": "{The 5th Workshop on Tractable Probabilistic Modeling}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "anantharam1989",
     "entry_type": "article",
     "title": "A proof of the {M}arkov chain tree theorem",
@@ -516,19 +1591,73 @@
     "resolution": "api"
   },
   {
-    "key": "anderson1985",
+    "key": "anderson1985eigenvalues",
     "entry_type": "article",
-    "title": "Eigenvalues of the {L}aplacian of a graph",
+    "title": "{Eigenvalues of the Laplacian of a Graph}",
     "authors": [
-      "Anderson, Jr., William N.",
-      "Morley, Thomas D."
+      "Anderson Jr, William N",
+      "Morley, Thomas D"
     ],
     "year": "1985",
     "venue": "Linear and Multilinear Algebra",
     "doi": "10.1080/03081088508817681",
     "arxiv_id": null,
     "sources": [
+      "own-anticorr",
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "andrieu2009pseudo",
+    "entry_type": "article",
+    "title": "{The Pseudo-Marginal Approach for Efficient Monte Carlo Computations}",
+    "authors": [
+      "Andrieu, Christophe",
+      "Roberts, Gareth O."
+    ],
+    "year": "2009",
+    "venue": "Annals of Statistics",
+    "doi": "10.1214/07-AOS574",
+    "arxiv_id": "0903.5480",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "armagan2013generalized",
+    "entry_type": "article",
+    "title": "{Generalized Double Pareto Shrinkage}",
+    "authors": [
+      "Armagan, Artin",
+      "Dunson, David B",
+      "Lee, Jaeyong"
+    ],
+    "year": "2013",
+    "venue": "Statistica Sinica",
+    "doi": null,
+    "arxiv_id": "1104.0861",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "arthur2007k",
+    "entry_type": "inproceedings",
+    "title": "{K-Means++: The Advantages of Careful Seeding}",
+    "authors": [
+      "Arthur, David",
+      "Vassilvitskii, Sergei"
+    ],
+    "year": "2007",
+    "venue": "{Proceedings of the Eighteenth Annual ACM-SIAM Symposium on Discrete Algorithms}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": null
   },
@@ -550,6 +1679,63 @@
     "resolution": null
   },
   {
+    "key": "bai2018beta",
+    "entry_type": "article",
+    "title": "{On the Beta Prime Prior for Scale Parameters in High-Dimensional Bayesian Regression Models}",
+    "authors": [
+      "Bai, Ray",
+      "Ghosh, Malay"
+    ],
+    "year": "2019",
+    "venue": "Statistica Sinica",
+    "doi": null,
+    "arxiv_id": "1807.06539",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "bai2022spike",
+    "entry_type": "article",
+    "title": "{Spike-and-Slab Group Lassos for Grouped Regression and Sparse Generalized Additive Models}",
+    "authors": [
+      "Bai, Ray",
+      "Moran, Gemma E",
+      "Antonelli, Joseph L",
+      "Chen, Yong",
+      "Boland, Mary R"
+    ],
+    "year": "2022",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": "1903.01979",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "baldassarre2016group",
+    "entry_type": "article",
+    "title": "{Group-Sparse Model Selection: Hardness and Relaxations}",
+    "authors": [
+      "Baldassarre, Luca",
+      "Bhan, Nirav",
+      "Cevher, Volkan",
+      "Kyrillidis, Anastasios",
+      "Satpathi, Siddhartha"
+    ],
+    "year": "2016",
+    "venue": "IEEE Transactions on Information Theory",
+    "doi": null,
+    "arxiv_id": "1303.3207",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
     "key": "bandeira2023",
     "entry_type": "article",
     "title": "Matrix concentration inequalities and free probability",
@@ -566,6 +1752,41 @@
       "references"
     ],
     "resolution": "api"
+  },
+  {
+    "key": "banerjee2013bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Estimation of a Sparse Precision Matrix}",
+    "authors": [
+      "Banerjee, Sayantan",
+      "Ghosal, Subhashis"
+    ],
+    "year": "2013",
+    "venue": "arXiv Preprint arXiv:1309.1754",
+    "doi": null,
+    "arxiv_id": "1309.1754",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "banerjee2019spectral",
+    "entry_type": "article",
+    "title": "{Spectral Clustering via Sparse Graph Structure Learning with Application to Proteomic Signaling Networks in Cancer}",
+    "authors": [
+      "Banerjee, Sayantan",
+      "Akbani, Rehan",
+      "Baladandayuthapani, Veerabhadran"
+    ],
+    "year": "2019",
+    "venue": "{Computational Statistics \\& Data Analysis}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
   },
   {
     "key": "banerjee2021",
@@ -601,6 +1822,41 @@
     "resolution": null
   },
   {
+    "key": "baptista2018bayesian",
+    "entry_type": "inproceedings",
+    "title": "{Bayesian Optimization of Combinatorial Structures}",
+    "authors": [
+      "Baptista, Ricardo",
+      "Poloczek, Matthias"
+    ],
+    "year": "2018",
+    "venue": "Proceedings of the 35th International Conference on Machine Learning",
+    "doi": null,
+    "arxiv_id": "1806.08838",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "bassett2018nature",
+    "entry_type": "article",
+    "title": "{On the Nature and Use of Models in Network Neuroscience}",
+    "authors": [
+      "Bassett, Danielle S",
+      "Zurn, Perry",
+      "Gold, Joshua I"
+    ],
+    "year": "2018",
+    "venue": "Nature Reviews Neuroscience",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
     "key": "batson2012",
     "entry_type": "article",
     "title": "Twice-{R}amanujan sparsifiers",
@@ -617,6 +1873,75 @@
       "references"
     ],
     "resolution": "api"
+  },
+  {
+    "key": "bauschke2011convex",
+    "entry_type": "book",
+    "title": "{Convex Analysis and Monotone Operator Theory in Hilbert Spaces}",
+    "authors": [
+      "Bauschke, Heinz H.",
+      "Combettes, Patrick L."
+    ],
+    "year": "2011",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "bayes_svm",
+    "entry_type": "article",
+    "title": "{Data Augmentation for Support Vector Machines}",
+    "authors": [
+      "Nicholas G. Polson",
+      "Steven L. Scott"
+    ],
+    "year": "2011",
+    "venue": "Bayesian Analysis",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "beck2017first",
+    "entry_type": "book",
+    "title": "{First-Order Methods in Optimization}",
+    "authors": [
+      "Beck, Amir"
+    ],
+    "year": "2017",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "behseta2005hierarchical",
+    "entry_type": "article",
+    "title": "{Hierarchical Models for Assessing Variability Among Functions}",
+    "authors": [
+      "Behseta, Sam",
+      "Kass, Robert E",
+      "Wallstrom, Garrick L"
+    ],
+    "year": "2005",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
   },
   {
     "key": "belkin2008",
@@ -653,6 +1978,188 @@
     "resolution": null
   },
   {
+    "key": "berger2009formal",
+    "entry_type": "article",
+    "title": "{The Formal Definition of Reference Priors}",
+    "authors": [
+      "Berger, James O",
+      "Bernardo, Jos{\\'e} M",
+      "Sun, Dongchu",
+      "others"
+    ],
+    "year": "2009",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": "0904.0156",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "bertsekas2009convex",
+    "entry_type": "book",
+    "title": "{Convex Optimization Theory}",
+    "authors": [
+      "Bertsekas, Dimitri"
+    ],
+    "year": "2009",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "bertsekas2014constrained",
+    "entry_type": "book",
+    "title": "{Constrained Optimization and Lagrange Multiplier Methods}",
+    "authors": [
+      "Bertsekas, Dimitri P"
+    ],
+    "year": "2014",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "beskos2013optimal",
+    "entry_type": "article",
+    "title": "{Optimal Tuning of the Hybrid Monte Carlo Algorithm}",
+    "authors": [
+      "Beskos, Alexandros",
+      "Pillai, Natesh",
+      "Roberts, Gareth",
+      "Sanz-Serna, Jesus-Maria",
+      "Stuart, Andrew"
+    ],
+    "year": "2013",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": "1001.4460",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "betancourt2017bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Fused Lasso Regression for Dynamic Binary Networks}",
+    "authors": [
+      "Betancourt, Brenda",
+      "Rodr{\\'\\i}guez, Abel",
+      "Boyd, Naomi"
+    ],
+    "year": "2017",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "doi": null,
+    "arxiv_id": "1710.01369",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "bhadra2016default",
+    "entry_type": "article",
+    "title": "{Default Bayesian Analysis With Global-Local Shrinkage Priors}",
+    "authors": [
+      "Bhadra, Anindya",
+      "Datta, Jyotishka",
+      "Polson, Nicholas G",
+      "Willard, Brandon"
+    ],
+    "year": "2016",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": "1510.03516",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "bhattacharya2011sparse",
+    "entry_type": "article",
+    "title": "{Sparse Bayesian Infinite Factor Models}",
+    "authors": [
+      "Bhattacharya, Anirban",
+      "Dunson, David B"
+    ],
+    "year": "2011",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "bhattacharya2015dirichlet",
+    "entry_type": "article",
+    "title": "{Dirichlet--Laplace Priors for Optimal Shrinkage}",
+    "authors": [
+      "Bhattacharya, Anirban",
+      "Pati, Debdeep",
+      "Pillai, Natesh S",
+      "Dunson, David B"
+    ],
+    "year": "2015",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": "1401.5398",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "bhattacharya2016fast",
+    "entry_type": "article",
+    "title": "{Fast Sampling With Gaussian Scale Mixture Priors in High-Dimensional Regression}",
+    "authors": [
+      "Anirban Bhattacharya",
+      "Antik Chakraborty",
+      "Bani K. Mallick"
+    ],
+    "year": "2016",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": "1506.04778",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "bickel2009simultaneous",
+    "entry_type": "article",
+    "title": "{Simultaneous Analysis of Lasso and Dantzig Selector}",
+    "authors": [
+      "Bickel, Peter J.",
+      "Ritov, Ya'acov",
+      "Tsybakov, Alexandre B."
+    ],
+    "year": "2009",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": "0801.1095",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
     "key": "bilu2006",
     "entry_type": "article",
     "title": "Lifts, discrepancy and nearly optimal spectral gap",
@@ -666,6 +2173,49 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "bingham2019pyro",
+    "entry_type": "article",
+    "title": "{Pyro: Deep Universal Probabilistic Programming}",
+    "authors": [
+      "Eli Bingham",
+      "Jonathan P. Chen",
+      "Martin Jankowiak",
+      "Fritz Obermeyer",
+      "Neeraj Pradhan",
+      "Theofanis Karaletsos",
+      "Rohit Singh",
+      "Paul A. Szerlip",
+      "Paul Horsfall",
+      "Noah D. Goodman"
+    ],
+    "year": "2019",
+    "venue": "Journal of Machine Learning Research ",
+    "doi": null,
+    "arxiv_id": "1810.09538",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "bishop1975discrete",
+    "entry_type": "book",
+    "title": "{Discrete Multivariate Analysis: Theory and Practice}",
+    "authors": [
+      "Bishop, Yvonne MM",
+      "Fienberg, Stephen E",
+      "Holland, Paul W"
+    ],
+    "year": "1975",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": null
   },
@@ -687,6 +2237,59 @@
       "references"
     ],
     "resolution": "api"
+  },
+  {
+    "key": "blei2003latent",
+    "entry_type": "article",
+    "title": "{Latent Dirichlet Allocation}",
+    "authors": [
+      "Blei, David M",
+      "Ng, Andrew Y",
+      "Jordan, Michael I"
+    ],
+    "year": "2003",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "blei2017variational",
+    "entry_type": "article",
+    "title": "{Variational Inference: A Review for Statisticians}",
+    "authors": [
+      "Blei, David M",
+      "Kucukelbir, Alp",
+      "McAuliffe, Jon D"
+    ],
+    "year": "2017",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": "1601.00670",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "bondell2014consistent",
+    "entry_type": "article",
+    "title": "{Consistent High-Dimensional Bayesian Variable Selection via Penalized Credible Regions}",
+    "authors": [
+      "Bondell, Howard D",
+      "Reich, Brian J"
+    ],
+    "year": "2012",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
   },
   {
     "key": "bondy2008",
@@ -756,6 +2359,131 @@
     "resolution": null
   },
   {
+    "key": "borkar2017gradient",
+    "entry_type": "article",
+    "title": "{Gradient Estimation With Simultaneous Perturbation and Compressive Sensing}",
+    "authors": [
+      "Borkar, Vivek S",
+      "Dwaracherla, Vikranth Reddy",
+      "Sahasrabudhe, Neeraja"
+    ],
+    "year": "2017",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": "1511.08768",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "bottolo2010evolutionary",
+    "entry_type": "article",
+    "title": "{Evolutionary Stochastic Search for Bayesian Model Exploration}",
+    "authors": [
+      "Bottolo, Leonard",
+      "Richardson, Sylvia"
+    ],
+    "year": "2010",
+    "venue": "Bayesian Analysis",
+    "doi": null,
+    "arxiv_id": "1002.2706",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "boyd2004convex",
+    "entry_type": "book",
+    "title": "{Convex Optimization}",
+    "authors": [
+      "Boyd, Stephen",
+      "Vandenberghe, Lieven"
+    ],
+    "year": "2004",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "boyd2011distributed",
+    "entry_type": "book",
+    "title": "{Distributed Optimization and Statistical Learning via the Alternating Direction Method of Multipliers}",
+    "authors": [
+      "Boyd, Stephen",
+      "Parikh, Neal",
+      "Chu, Eric"
+    ],
+    "year": "2011",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "bredel2005high",
+    "entry_type": "article",
+    "title": "{High-Resolution Genome-Wide Mapping of Genetic Alterations in Human Glial Brain Tumors}",
+    "authors": [
+      "Bredel, Markus",
+      "Bredel, Claudia",
+      "Juric, Dejan",
+      "Harsh, Griffith R.",
+      "Vogel, Hannes",
+      "Recht, Lawrence D.",
+      "Sikic, Branimir I."
+    ],
+    "year": "2005",
+    "venue": "{Cancer Research}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "breiman2001random",
+    "entry_type": "article",
+    "title": "{Random Forests}",
+    "authors": [
+      "Breiman, Leo"
+    ],
+    "year": "2001",
+    "venue": "Machine Learning",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "breth1978bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Confidence Bands for a Distribution Function}",
+    "authors": [
+      "Breth, M",
+      "others"
+    ],
+    "year": "1978",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
     "key": "brightwell1991",
     "entry_type": "article",
     "title": "Counting linear extensions",
@@ -790,6 +2518,23 @@
     "resolution": null
   },
   {
+    "key": "buhlmann2011statistics",
+    "entry_type": "book",
+    "title": "{Statistics for High-Dimensional Data: Methods, Theory and Applications}",
+    "authors": [
+      "B{\\\"u}hlmann, Peter",
+      "Van De Geer, Sara"
+    ],
+    "year": "2011",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
     "key": "burton1993",
     "entry_type": "article",
     "title": "Local characteristics, entropy and limit theorems for spanning trees and domino tilings via transfer-impedances",
@@ -808,6 +2553,86 @@
     "resolution": "api"
   },
   {
+    "key": "candes2009exact",
+    "entry_type": "article",
+    "title": "{Exact Matrix Completion via Convex Optimization}",
+    "authors": [
+      "Cand{\\`e}s, Emmanuel J.",
+      "Recht, Benjamin"
+    ],
+    "year": "2009",
+    "venue": "{Foundations of Computational Mathematics}",
+    "doi": null,
+    "arxiv_id": "0805.4471",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "candes2011robust",
+    "entry_type": "article",
+    "title": "{Robust Principal Component Analysis?}",
+    "authors": [
+      "Cand{\\`e}s, Emmanuel J.",
+      "Li, Xiaodong",
+      "Ma, Yi",
+      "Wright, John"
+    ],
+    "year": "2011",
+    "venue": "Journal of the ACM (JACM)",
+    "doi": null,
+    "arxiv_id": "0912.3599",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "carota2015bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Nonparametric Disclosure Risk Estimation via Mixed Effects Log-Linear Models}",
+    "authors": [
+      "Cinzia Carota",
+      "Maurizio Filippone",
+      "Roberto Leombruni",
+      "Silvia Polettini"
+    ],
+    "year": "2015",
+    "venue": "The Annals of Applied Statistics",
+    "doi": "10.1214/15-AOAS807",
+    "arxiv_id": "1306.5995",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "carpenter2017stan",
+    "entry_type": "article",
+    "title": "{Stan: A Probabilistic Programming Language}",
+    "authors": [
+      "Carpenter, Bob",
+      "Gelman, Andrew",
+      "Hoffman, Matthew D",
+      "Lee, Daniel",
+      "Goodrich, Ben",
+      "Betancourt, Michael",
+      "Brubaker, Marcus A",
+      "Guo, Jiqiang",
+      "Li, Peter",
+      "Riddell, Allen"
+    ],
+    "year": "2017",
+    "venue": "Journal of Statistical Software",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
     "key": "cartwright1956",
     "entry_type": "article",
     "title": "Structural balance: a generalization of {H}eider's theory",
@@ -821,6 +2646,132 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "carvalho2009handling",
+    "entry_type": "inproceedings",
+    "title": "{Handling Sparsity via the Horseshoe}",
+    "authors": [
+      "Carvalho, Carlos M.",
+      "Polson, Nicholas G.",
+      "Scott, James G."
+    ],
+    "year": "2009",
+    "venue": "{Artificial Intelligence and Statistics}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "carvalho2010horseshoe",
+    "entry_type": "article",
+    "title": "{The Horseshoe Estimator for Sparse Signals}",
+    "authors": [
+      "Carvalho, Carlos M",
+      "Polson, Nicholas G",
+      "Scott, James G"
+    ],
+    "year": "2010",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "carvalho2021variable",
+    "entry_type": "incollection",
+    "title": "{Variable Selection and Interaction Detection with Bayesian Additive Regression Trees}",
+    "authors": [
+      "Carvalho, Carlos M",
+      "George, Edward I",
+      "Hahn, P Richard",
+      "McCulloch, Robert E"
+    ],
+    "year": "2021",
+    "venue": "{Handbook of Bayesian Variable Selection}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "castillo2012needles",
+    "entry_type": "article",
+    "title": "{Needles and Straw in a Haystack: Posterior Concentration for Possibly Sparse Sequences}",
+    "authors": [
+      "Castillo, Isma{\\\"e}l",
+      "van der Vaart, Aad"
+    ],
+    "year": "2012",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": "1211.1197",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "castillo2015bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Linear Regression With Sparse Priors}",
+    "authors": [
+      "Castillo, Isma{\\\"e}l",
+      "Schmidt-Hieber, Johannes",
+      "Van der Vaart, Aad"
+    ],
+    "year": "2015",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": "1403.0735",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "castillo2018empirical",
+    "entry_type": "article",
+    "title": "{Empirical Bayes Analysis of Spike and Slab Posterior Distributions}",
+    "authors": [
+      "Castillo, Isma{\\\"e}l",
+      "Mismer, Romain"
+    ],
+    "year": "2018",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "castillo2020spike",
+    "entry_type": "article",
+    "title": "{On Spike and Slab Empirical Bayes Multiple Testing}",
+    "authors": [
+      "Isma{\\\"e}l Castillo",
+      "{\\'E}tienne Roquain"
+    ],
+    "year": "2020",
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/19-AOS1897",
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": null
   },
@@ -897,6 +2848,24 @@
     "resolution": null
   },
   {
+    "key": "chandra2021bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Scalable Precision Factor Analysis for Massive Sparse Gaussian Graphical Models}",
+    "authors": [
+      "Chandra, Noirrit Kiran",
+      "Mueller, Peter",
+      "Sarkar, Abhra"
+    ],
+    "year": "2021",
+    "venue": "arXiv Preprint arXiv:2107.11316",
+    "doi": null,
+    "arxiv_id": "2107.11316",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
     "key": "cheeger1970",
     "entry_type": "incollection",
     "title": "A lower bound for the smallest eigenvalue of the {L}aplacian",
@@ -911,6 +2880,58 @@
       "references"
     ],
     "resolution": null
+  },
+  {
+    "key": "chen1998toward",
+    "entry_type": "article",
+    "title": "{Toward Black-Box Sampling: A Random-Direction Interior-Point Markov Chain Approach}",
+    "authors": [
+      "Chen, Ming-Hui",
+      "Schmeiser, Bruce"
+    ],
+    "year": "1998",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "chen2001atomic",
+    "entry_type": "article",
+    "title": "{Atomic Decomposition by Basis Pursuit}",
+    "authors": [
+      "Chen, Scott Shaobing",
+      "Donoho, David L",
+      "Saunders, Michael A"
+    ],
+    "year": "2001",
+    "venue": "SIAM Review",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "chen2022hit",
+    "entry_type": "article",
+    "title": "{Hit-and-run Mixing via Localization Schemes}",
+    "authors": [
+      "Chen, Yuansi",
+      "Eldan, Ronen"
+    ],
+    "year": "2022",
+    "venue": "arXiv preprint arXiv:2212.00297",
+    "doi": null,
+    "arxiv_id": "2212.00297",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
   },
   {
     "key": "chen2025",
@@ -932,6 +2953,143 @@
       "references"
     ],
     "resolution": "api"
+  },
+  {
+    "key": "cheng2008semi",
+    "entry_type": "article",
+    "title": "{Higher Order Semiparametric Frequentist Inference with the Profile Sampler}",
+    "authors": [
+      "Guang Cheng",
+      "Michael R. Kosorok"
+    ],
+    "year": "2008",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": "math/0605134",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "cheng2009penalized",
+    "entry_type": "article",
+    "title": "{The Penalized Profile Sampler}",
+    "authors": [
+      "Cheng, Guang",
+      "Kosorok, Michael R"
+    ],
+    "year": "2009",
+    "venue": "Journal of Multivariate Analysis",
+    "doi": null,
+    "arxiv_id": "math/0701540",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "chi2015splitting",
+    "entry_type": "article",
+    "title": "{Splitting Methods for Convex Clustering}",
+    "authors": [
+      "Chi, Eric C",
+      "Lange, Kenneth"
+    ],
+    "year": "2015",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "doi": null,
+    "arxiv_id": "1304.0499",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "chi2019matrix",
+    "entry_type": "article",
+    "title": "{Matrix Completion from a Computational Statistics Perspective}",
+    "authors": [
+      "Chi, Eric C.",
+      "Li, Tianxi"
+    ],
+    "year": "2019",
+    "venue": "Wiley Interdisciplinary Reviews: Computational Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "chipman2010bart",
+    "entry_type": "article",
+    "title": "{BART: Bayesian Additive Regression Trees}",
+    "authors": [
+      "Hugh A. Chipman",
+      "Edward I. George",
+      "Robert E. McCulloch"
+    ],
+    "year": "2010",
+    "venue": "The Annals of Applied Statistics",
+    "doi": "10.1214/09-AOAS285",
+    "arxiv_id": "0806.3286",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "choi2007posterior",
+    "entry_type": "article",
+    "title": "On posterior consistency in nonparametric regression problems",
+    "authors": [
+      "Choi, Taeryon",
+      "Schervish, Mark J"
+    ],
+    "year": "2007",
+    "venue": "Journal of Multivariate Analysis",
+    "doi": "10.1016/j.jmva.2007.01.004",
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "chow2014preconditioned",
+    "entry_type": "article",
+    "title": "{Preconditioned Krylov Subspace Methods for Sampling Multivariate Gaussian Distributions}",
+    "authors": [
+      "Chow, Edmond",
+      "Saad, Yousef"
+    ],
+    "year": "2014",
+    "venue": "SIAM Journal on Scientific Computing",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "christensen2020bayesian",
+    "entry_type": "article",
+    "title": "{A Bayesian Hierarchical Model for Related Densities by Using P{\\'o}lya Trees}",
+    "authors": [
+      "Christensen, Jonathan",
+      "Ma, Li"
+    ],
+    "year": "2020",
+    "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
   },
   {
     "key": "chung1993",
@@ -1005,6 +3163,47 @@
     "resolution": null
   },
   {
+    "key": "cole2021surface",
+    "entry_type": "article",
+    "title": "{Surface-Based Connectivity Integration: An Atlas-Free Approach to Jointly Study Functional and Structural Connectivity}",
+    "authors": [
+      "Cole, Martin",
+      "Murray, Kyle",
+      "St-Onge, Etienne",
+      "Risk, Benjamin",
+      "Zhong, Jianhui",
+      "Schifitto, Giovanni",
+      "Descoteaux, Maxime",
+      "Zhang, Zhengwu"
+    ],
+    "year": "2021",
+    "venue": "{Human Brain Mapping}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "cook2010envelope",
+    "entry_type": "article",
+    "title": "{Envelope Models for Parsimonious and Efficient Multivariate Linear Regression}",
+    "authors": [
+      "Cook, R Dennis",
+      "Li, Bing",
+      "Chiaromonte, Francesca"
+    ],
+    "year": "2010",
+    "venue": "Statistica Sinica",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "cormen2009",
     "entry_type": "book",
     "title": "Introduction to Algorithms",
@@ -1020,6 +3219,41 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "cortes1995support",
+    "entry_type": "article",
+    "title": "{Support-Vector Networks}",
+    "authors": [
+      "Cortes, Corinna",
+      "Vapnik, Vladimir"
+    ],
+    "year": "1995",
+    "venue": "Machine Learning",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "cristianini2001spectral",
+    "entry_type": "article",
+    "title": "{Spectral Kernel Methods for Clustering}",
+    "authors": [
+      "Cristianini, Nello",
+      "Shawe-Taylor, John",
+      "Kandola, Jaz"
+    ],
+    "year": "2001",
+    "venue": "{Advances in Neural Information Processing Systems}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": null
   },
@@ -1115,6 +3349,22 @@
     "resolution": "api"
   },
   {
+    "key": "cuturi2013sinkhorn",
+    "entry_type": "article",
+    "title": "{Sinkhorn Distances: Lightspeed Computation of Optimal Transport}",
+    "authors": [
+      "Cuturi, Marco"
+    ],
+    "year": "2013",
+    "venue": "Advances in Neural Information Processing Systems",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
     "key": "cvetkovic1995",
     "entry_type": "book",
     "title": "Spectra of Graphs",
@@ -1131,6 +3381,23 @@
       "references"
     ],
     "resolution": null
+  },
+  {
+    "key": "dawid2015bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Model Selection Based on Proper Scoring Rules}",
+    "authors": [
+      "Dawid, A Philip",
+      "Musio, Monica"
+    ],
+    "year": "2015",
+    "venue": "Bayesian Analysis",
+    "doi": null,
+    "arxiv_id": "1409.5291",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
   },
   {
     "key": "decelle2011",
@@ -1182,6 +3449,60 @@
     "arxiv_id": "2201.06385",
     "sources": [
       "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "diaconis1986consistency",
+    "entry_type": "article",
+    "title": "{On the Consistency of Bayes Estimates}",
+    "authors": [
+      "Diaconis, Persi",
+      "Freedman, David"
+    ],
+    "year": "1986",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "dimatteo2001bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Curve-Fitting with Free-Knot Splines}",
+    "authors": [
+      "DiMatteo, Ilaria",
+      "Genovese, Christopher R",
+      "Kass, Robert E"
+    ],
+    "year": "2001",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "dinh2016density",
+    "entry_type": "inproceedings",
+    "title": "{Density Estimation Using Real NVP}",
+    "authors": [
+      "Dinh, Laurent",
+      "Sohl-Dickstein, Jascha",
+      "Bengio, Samy"
+    ],
+    "year": "2016",
+    "venue": "{Proceedings of International Conference on Learning Representations}",
+    "doi": null,
+    "arxiv_id": "1605.08803",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
     ],
     "resolution": "api"
   },
@@ -1240,6 +3561,236 @@
     "resolution": "bib"
   },
   {
+    "key": "duan2019transport",
+    "entry_type": "article",
+    "title": "{Transport Monte Carlo}",
+    "authors": [
+      "Duan, Leo L"
+    ],
+    "year": "2019",
+    "venue": "arXiv Preprint arXiv:1907.10448",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "duan2020bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Constraint Relaxation}",
+    "authors": [
+      "Duan, Leo L",
+      "Young, Alexander L",
+      "Nishimura, Akihiko",
+      "Dunson, David B"
+    ],
+    "year": "2020",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": "1801.01525",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "duan2022low",
+    "entry_type": "article",
+    "title": "{Low Tree-Rank Bayesian Vector Autoregression Model}",
+    "authors": [
+      "Duan, Leo L",
+      "Yuwen, Zeyu",
+      "Michailidis, George",
+      "Zhang, Zhengwu"
+    ],
+    "year": "2023",
+    "venue": "arXiv Preprint arXiv:2204.01573",
+    "doi": null,
+    "arxiv_id": "2204.01573",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "duan2023bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Spiked Laplacian Graphs}",
+    "authors": [
+      "Duan, Leo L",
+      "Michailidis, George",
+      "Ding, Mingzhou"
+    ],
+    "year": "2023",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "duane1987hybrid",
+    "entry_type": "article",
+    "title": "{Hybrid Monte Carlo}",
+    "authors": [
+      "Duane, Simon",
+      "Kennedy, Anthony D",
+      "Pendleton, Brian J",
+      "Roweth, Duncan"
+    ],
+    "year": "1987",
+    "venue": "Physics Letters B",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "duchi2008efficient",
+    "entry_type": "inproceedings",
+    "title": "{Efficient Projections Onto the $L_1$-Ball for Learning in High Dimensions}",
+    "authors": [
+      "Duchi, John",
+      "Shalev-Shwartz, Shai",
+      "Singer, Yoram",
+      "Chandra, Tushar"
+    ],
+    "year": "2008",
+    "venue": "{Proceedings of the 25th International Conference on Machine Learning}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "dunson2003bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Inference on Order-Constrained Parameters in Generalized Linear Models}",
+    "authors": [
+      "Dunson, David B.",
+      "Neelon, Brian"
+    ],
+    "year": "2003",
+    "venue": "Biometrics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "dunson2005approximate",
+    "entry_type": "article",
+    "title": "{Approximate Bayesian Inference for Quantiles}",
+    "authors": [
+      "Dunson, David B",
+      "Taylor, Jack A"
+    ],
+    "year": "2005",
+    "venue": "Journal of Nonparametric Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "edgar2007measure",
+    "entry_type": "book",
+    "title": "{Measure, Topology, and Fractal Geometry}",
+    "authors": [
+      "Edgar, Gerald"
+    ],
+    "year": "2007",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "edmonds1977min",
+    "entry_type": "incollection",
+    "title": "{A Min-Max Relation for Submodular Functions on Graphs}",
+    "authors": [
+      "Jack Edmonds",
+      "Rick Giles"
+    ],
+    "year": "1977",
+    "venue": "Studies in Integer Programming",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "efron2004least",
+    "entry_type": "article",
+    "title": "{Least Angle Regression}",
+    "authors": [
+      "Efron, Bradley",
+      "Hastie, Trevor",
+      "Johnstone, Iain",
+      "Tibshirani, Robert"
+    ],
+    "year": "2004",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": "math/0406456",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "el2018learning",
+    "entry_type": "techreport",
+    "title": "{Learning With Structured Sparsity: From Discrete to Convex and Back.}",
+    "authors": [
+      "El Halabi, Marwa"
+    ],
+    "year": "2018",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "elhamifar2009sparse",
+    "entry_type": "inproceedings",
+    "title": "{Sparse Subspace Clustering}",
+    "authors": [
+      "Elhamifar, Ehsan",
+      "Vidal, Ren{\\'e}"
+    ],
+    "year": "2009",
+    "venue": "{2009 IEEE Conference on Computer Vision and Pattern Recognition}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "erdos1959",
     "entry_type": "article",
     "title": "On random graphs {I}",
@@ -1255,6 +3806,58 @@
       "references"
     ],
     "resolution": null
+  },
+  {
+    "key": "evans2016measuring",
+    "entry_type": "article",
+    "title": "{Measuring Statistical Evidence Using Relative Belief}",
+    "authors": [
+      "Evans, Michael"
+    ],
+    "year": "2016",
+    "venue": "Computational and Structural Biotechnology Journal",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "fahrmeir_multivariate_2010",
+    "entry_type": "book",
+    "title": "Multivariate {Statistical} {Modelling} {Based} on {Generalized} {Linear} {Models}",
+    "authors": [
+      "Ludwig Fahrmeir",
+      "Gerhard Tutz"
+    ],
+    "year": "2001",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "fan2017high",
+    "entry_type": "article",
+    "title": "{High Dimensional Semiparametric Latent Graphical Model for Mixed Data}",
+    "authors": [
+      "Fan, Jianqing",
+      "Liu, Han",
+      "Ning, Yang",
+      "Zou, Hui"
+    ],
+    "year": "2017",
+    "venue": "Journal of the Royal Statistical Society: Series B (Statistical Methodology)",
+    "doi": null,
+    "arxiv_id": "1404.7236",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
   },
   {
     "key": "fanuel2018",
@@ -1276,6 +3879,23 @@
     "resolution": "bib"
   },
   {
+    "key": "faulkner2018locally",
+    "entry_type": "article",
+    "title": "{Locally Adaptive Smoothing With Markov Random Fields and Shrinkage Priors}",
+    "authors": [
+      "Faulkner, James R",
+      "Minin, Vladimir N"
+    ],
+    "year": "2018",
+    "venue": "Bayesian Analysis",
+    "doi": null,
+    "arxiv_id": "1512.06505",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
     "key": "feder1992",
     "entry_type": "inproceedings",
     "title": "Balanced matroids",
@@ -1289,6 +3909,23 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "federer2014geometric",
+    "entry_type": "book",
+    "title": "{Geometric Measure Theory}",
+    "authors": [
+      "Federer, Herbert"
+    ],
+    "year": "2014",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
     ],
     "resolution": null
   },
@@ -1325,6 +3962,22 @@
     "resolution": null
   },
   {
+    "key": "fienberg1972multiple",
+    "entry_type": "article",
+    "title": "{The Multiple Recapture Census for Closed Populations and Incomplete 2k Contingency Tables}",
+    "authors": [
+      "Fienberg, Stephen E"
+    ],
+    "year": "1972",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "foster1949",
     "entry_type": "incollection",
     "title": "The average impedance of an electrical network",
@@ -1337,6 +3990,39 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "fraley2002model",
+    "entry_type": "article",
+    "title": "{Model-Based Clustering, Discriminant Analysis, and Density Estimation}",
+    "authors": [
+      "Fraley, Chris",
+      "Raftery, Adrian E"
+    ],
+    "year": "2002",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "friedman2001greedy",
+    "entry_type": "article",
+    "title": "{Greedy Function Approximation: A Gradient Boosting Machine}",
+    "authors": [
+      "Jerome H. Friedman"
+    ],
+    "year": "2001",
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/aos/1013203451",
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": null
   },
@@ -1374,6 +4060,316 @@
     "resolution": null
   },
   {
+    "key": "gabrel2014recent",
+    "entry_type": "article",
+    "title": "{Recent Advances in Robust Optimization: An Overview}",
+    "authors": [
+      "Gabrel, Virginie",
+      "Murat, Cécile",
+      "Thiele, Aurélie"
+    ],
+    "year": "2014",
+    "venue": "European Journal of Operational Research",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "gabrie2022adaptive",
+    "entry_type": "article",
+    "title": "{Adaptive Monte Carlo Augmented With Normalizing Flows}",
+    "authors": [
+      "Gabri{\\'e}, Marylou",
+      "Rotskoff, Grant M",
+      "Vanden-Eijnden, Eric"
+    ],
+    "year": "2022",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": null,
+    "arxiv_id": "2105.12603",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "gandy2011tensor",
+    "entry_type": "article",
+    "title": "{Tensor Completion and Low-N-Rank Tensor Recovery via Convex Optimization}",
+    "authors": [
+      "Gandy, Silvia",
+      "Recht, Benjamin",
+      "Yamada, Isao"
+    ],
+    "year": "2011",
+    "venue": "Inverse Problems",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "gao2020flow",
+    "entry_type": "article",
+    "title": "{I-Flow: High-Dimensional Integration and Sampling With Normalizing Flows}",
+    "authors": [
+      "Gao, Christina",
+      "Isaacson, Joshua",
+      "Krause, Claudius"
+    ],
+    "year": "2020",
+    "venue": "Machine Learning: Science and Technology",
+    "doi": null,
+    "arxiv_id": "2001.05486",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "gelman2006prior",
+    "entry_type": "article",
+    "title": "{Prior Distributions for Variance Parameters in Hierarchical Models (Comment on Article by Browne and Draper)}",
+    "authors": [
+      "Gelman, Andrew"
+    ],
+    "year": "2006",
+    "venue": "Bayesian Analysis",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "gelman_bayesian_2014",
+    "entry_type": "book",
+    "title": "{Bayesian Data Analysis}",
+    "authors": [
+      "Gelman, Andrew"
+    ],
+    "year": "2014",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "george1993variable",
+    "entry_type": "article",
+    "title": "{Variable Selection via Gibbs Sampling}",
+    "authors": [
+      "George, Edward I.",
+      "McCulloch, Robert E."
+    ],
+    "year": "1993",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "george1995stochastic",
+    "entry_type": "article",
+    "title": "{Stochastic Search Variable Selection}",
+    "authors": [
+      "George, Edward I",
+      "McCulloch, Robert E"
+    ],
+    "year": "1995",
+    "venue": "{Markov Chain Monte Carlo in Practice}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "george1997approaches",
+    "entry_type": "article",
+    "title": "{Approaches for Bayesian Variable Selection}",
+    "authors": [
+      "George, Edward I",
+      "McCulloch, Robert E"
+    ],
+    "year": "1997",
+    "venue": "Statistica Sinica",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "geweke1996variable",
+    "entry_type": "article",
+    "title": "{Variable Selection and Model Comparison in Regression}",
+    "authors": [
+      "Geweke, John"
+    ],
+    "year": "1996",
+    "venue": "In Bayesian Statistics 5",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "ghosal1999posterior",
+    "entry_type": "article",
+    "title": "Posterior consistency of Dirichlet mixtures in density estimation",
+    "authors": [
+      "Ghosal, Subhashis",
+      "Ghosh, Jayanta K.",
+      "van der Vaart, Aad W."
+    ],
+    "year": "1999",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "ghosal2006posteriorgp",
+    "entry_type": "article",
+    "title": "Posterior consistency of Gaussian process prior for nonparametric binary regression",
+    "authors": [
+      "Ghosal, Subhashis",
+      "Roy, Anindya"
+    ],
+    "year": "2006",
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/009053606000000795",
+    "arxiv_id": "math/0702686",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "ghosh2003bayesian",
+    "entry_type": "incollection",
+    "title": "{Consistency Theorems}",
+    "authors": [
+      "Ghosh, J. K.",
+      "Ramamoorthi, R. V."
+    ],
+    "year": "2003",
+    "venue": "Bayesian Nonparametrics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "ghosh2009default",
+    "entry_type": "article",
+    "title": "{Default Prior Distributions and Efficient Posterior Computation in Bayesian Factor Analysis}",
+    "authors": [
+      "Ghosh, Joyee",
+      "Dunson, David B"
+    ],
+    "year": "2009",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "ghosh2011rao",
+    "entry_type": "article",
+    "title": "{Rao--Blackwellization for Bayesian Variable Selection and Model Averaging in Linear and Binary Regression: A Novel Data Augmentation Approach}",
+    "authors": [
+      "Ghosh, Joyee",
+      "Clyde, Merlise A"
+    ],
+    "year": "2011",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "ghosh2021strong",
+    "entry_type": "article",
+    "title": "{Strong Selection Consistency of Bayesian Vector Autoregressive Models Based on a Pseudo-Likelihood Approach}",
+    "authors": [
+      "Ghosh, Satyajit",
+      "Khare, Kshitij",
+      "Michailidis, George"
+    ],
+    "year": "2021",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "girolami2011riemann",
+    "entry_type": "article",
+    "title": "{Riemann Manifold Langevin and Hamiltonian Monte Carlo Methods}",
+    "authors": [
+      "Girolami, Mark",
+      "Calderhead, Ben"
+    ],
+    "year": "2011",
+    "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "gneiting2007strictly",
+    "entry_type": "article",
+    "title": "{Strictly Proper Scoring Rules, Prediction, and Estimation}",
+    "authors": [
+      "Gneiting, Tilmann",
+      "Raftery, Adrian E"
+    ],
+    "year": "2007",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "godsil2001",
     "entry_type": "book",
     "title": "Algebraic Graph Theory",
@@ -1387,6 +4383,182 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "gong2017low",
+    "entry_type": "article",
+    "title": "{Low-Dose Dynamic Myocardial Perfusion CT Image Reconstruction Using Pre-Contrast Normal-Dose CT Scan Induced Structure Tensor Total Variation Regularization}",
+    "authors": [
+      "Gong, Changfei",
+      "Han, Ce",
+      "Gan, Guanghui",
+      "Deng, Zhenxiang",
+      "Zhou, Yongqiang",
+      "Yi, Jinling",
+      "Zheng, Xiaomin",
+      "Xie, Congying",
+      "Jin, Xiance"
+    ],
+    "year": "2017",
+    "venue": "{Physics in Medicine \\& Biology}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "goodall1999projective",
+    "entry_type": "article",
+    "title": "{Projective Shape Analysis}",
+    "authors": [
+      "Goodall, Colin R.",
+      "Mardia, Kanti V."
+    ],
+    "year": "1999",
+    "venue": "{Journal of Computational and Graphical Statistics}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "goodman1968analysis",
+    "entry_type": "article",
+    "title": "{The Analysis of Cross-Classified Data: Independence, Quasi-Independence, and Interactions in Contingency Tables with or without Missing Entries}",
+    "authors": [
+      "Goodman, Leo A"
+    ],
+    "year": "1968",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "grandvalet2004semi",
+    "entry_type": "article",
+    "title": "{Semi-Supervised Learning by Entropy Minimization}",
+    "authors": [
+      "Grandvalet, Yves",
+      "Bengio, Yoshua"
+    ],
+    "year": "2004",
+    "venue": "Advances in Neural Information Processing Systems",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "grave2011trace",
+    "entry_type": "inproceedings",
+    "title": "{Trace Lasso: A Trace Norm Regularization for Correlated Designs}",
+    "authors": [
+      "Grave, Edouard",
+      "Obozinski, Guillaume R",
+      "Bach, Francis R"
+    ],
+    "year": "2011",
+    "venue": "{Advances in Neural Information Processing Systems}",
+    "doi": null,
+    "arxiv_id": "1109.1990",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "green1990use",
+    "entry_type": "article",
+    "title": "{On Use of the EM Algorithm for Penalized Likelihood Estimation}",
+    "authors": [
+      "Green, Peter J"
+    ],
+    "year": "1990",
+    "venue": "Journal of the Royal Statistical Society: Series B (Methodological)",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "green2009reversible",
+    "entry_type": "article",
+    "title": "{Reversible Jump McMc}",
+    "authors": [
+      "Green, Peter J",
+      "Hastie, David I"
+    ],
+    "year": "2009",
+    "venue": "Genetics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "griffin2023structured",
+    "entry_type": "article",
+    "title": "{Structured Shrinkage Priors}",
+    "authors": [
+      "Griffin, Maryclare",
+      "Hoff, Peter D"
+    ],
+    "year": "2023",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "doi": null,
+    "arxiv_id": "1902.05106",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "gueorguieva2001correlated",
+    "entry_type": "article",
+    "title": "{A Correlated Probit Model for Joint Modeling of Clustered Binary and Continuous Responses}",
+    "authors": [
+      "Gueorguieva, Ralitza V",
+      "Agresti, Alan"
+    ],
+    "year": "2001",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "gunn2005transformation",
+    "entry_type": "article",
+    "title": "{A Transformation Approach for Incorporating Monotone or Unimodal Constraints}",
+    "authors": [
+      "Gunn, Laura H",
+      "Dunson, David B"
+    ],
+    "year": "2005",
+    "venue": "Biostatistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
     ],
     "resolution": null
   },
@@ -1407,6 +4579,59 @@
     "resolution": null
   },
   {
+    "key": "hahn2015decoupling",
+    "entry_type": "article",
+    "title": "{Decoupling Shrinkage and Selection in Bayesian Linear Models: A Posterior Summary Perspective}",
+    "authors": [
+      "Hahn, P Richard",
+      "Carvalho, Carlos M"
+    ],
+    "year": "2015",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": "1408.0464",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "hahn2020bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Regression Tree Models for Causal Inference: Regularization, Confounding, and Heterogeneous Effects (With Discussion)}",
+    "authors": [
+      "Hahn, P Richard",
+      "Murray, Jared S",
+      "Carvalho, Carlos M"
+    ],
+    "year": "2020",
+    "venue": "Bayesian Analysis",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "hans2007shotgun",
+    "entry_type": "article",
+    "title": "{Shotgun Stochastic Search for “Large P” Regression}",
+    "authors": [
+      "Hans, Chris",
+      "Dobra, Adrian",
+      "West, Mike"
+    ],
+    "year": "2007",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
     "key": "harper1955",
     "entry_type": "article",
     "title": "Single band motion of conduction electrons in a uniform magnetic field",
@@ -1419,6 +4644,207 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "heide2020safe",
+    "entry_type": "inproceedings",
+    "title": "{Safe-Bayesian Generalized Linear Regression}",
+    "authors": [
+      "Heide, Rianne",
+      "Kirichenko, Alisa",
+      "Grunwald, Peter",
+      "Mehta, Nishant"
+    ],
+    "year": "2020",
+    "venue": "{International Conference on Artificial Intelligence and Statistics}",
+    "doi": null,
+    "arxiv_id": "1910.09227",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "hobert2012tvgs",
+    "entry_type": "incollection",
+    "title": "On the {Geometric} {Ergodicity} of {Two}-{Variable} {Gibbs} {Samplers}",
+    "authors": [
+      "Tan, Aixin",
+      "Jones, Galin L.",
+      "Hobert, James P."
+    ],
+    "year": "2013",
+    "venue": "Advances in {Modern} {Statistical} {Theory} and {Applications}: {A} {Festschrift} in honor of {Morris} {L}. {Eaton}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "hocking2011clusterpath",
+    "entry_type": "inproceedings",
+    "title": "{Clusterpath an Algorithm for Clustering Using Convex Fusion Penalties}",
+    "authors": [
+      "Hocking, Toby Dylan",
+      "Joulin, Armand",
+      "Bach, Francis",
+      "Vert, Jean-Philippe"
+    ],
+    "year": "2011",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "hoff2002latent",
+    "entry_type": "article",
+    "title": "{Latent Space Approaches to Social Network Analysis}",
+    "authors": [
+      "Hoff, Peter D",
+      "Raftery, Adrian E",
+      "Handcock, Mark S"
+    ],
+    "year": "2002",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "hoff2007extending",
+    "entry_type": "article",
+    "title": "{Extending the Rank Likelihood for Semiparametric Copula Estimation}",
+    "authors": [
+      "Hoff, Peter D."
+    ],
+    "year": "2007",
+    "venue": "The Annals of Applied Statistics",
+    "doi": null,
+    "arxiv_id": "math/0610413",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "hoff2009simulation",
+    "entry_type": "article",
+    "title": "{Simulation of the Matrix Bingham--Von Mises--Fisher Distribution, With Applications to Multivariate and Relational Data}",
+    "authors": [
+      "Hoff, Peter D"
+    ],
+    "year": "2009",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "doi": null,
+    "arxiv_id": "0712.4166",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "hoff2017lasso",
+    "entry_type": "article",
+    "title": "{Lasso, Fractional Norm and Structured Sparse Estimation Using a Hadamard Product Parametrization}",
+    "authors": [
+      "Hoff, Peter D"
+    ],
+    "year": "2017",
+    "venue": "Computational Statistics \\& Data Analysis",
+    "doi": null,
+    "arxiv_id": "1611.00040",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "hoffman2010integral",
+    "entry_type": "incollection",
+    "title": "{Integral Boundary Points of Convex Polyhedra}",
+    "authors": [
+      "Hoffman, Alan J.",
+      "Kruskal, Joseph B."
+    ],
+    "year": "2010",
+    "venue": "50 Years of Integer Programming 1958--2008: From the Early Years to the State-of-the-Art",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "hoffman2014no",
+    "entry_type": "article",
+    "title": "{The No-U-Turn Sampler: Adaptively Setting Path Lengths in Hamiltonian Monte Carlo}",
+    "authors": [
+      "Hoffman, Matthew D",
+      "Gelman, Andrew"
+    ],
+    "year": "2014",
+    "venue": "Journal of Machine Learning Research ",
+    "doi": null,
+    "arxiv_id": "1111.4246",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "hoffman2019neutra",
+    "entry_type": "inproceedings",
+    "title": "{Neutra-Lizing Bad Geometry in Hamiltonian Monte Carlo Using Neural Transport}",
+    "authors": [
+      "Hoffman, Matthew",
+      "Sountsov, Pavel",
+      "Dillon, Joshua V",
+      "Langmore, Ian",
+      "Tran, Dustin",
+      "Vasudevan, Srinivas"
+    ],
+    "year": "2018",
+    "venue": "{Symposium on Advances in Approximate Bayesian Inference}",
+    "doi": null,
+    "arxiv_id": "1903.03704",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "honey2009predicting",
+    "entry_type": "article",
+    "title": "{Predicting Human Resting-State Functional Connectivity From Structural Connectivity}",
+    "authors": [
+      "Honey, Christopher J",
+      "Sporns, Olaf",
+      "Cammoun, Leila",
+      "Gigandet, Xavier",
+      "Thiran, Jean-Philippe",
+      "Meuli, Reto",
+      "Hagmann, Patric"
+    ],
+    "year": "2009",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
     ],
     "resolution": null
   },
@@ -1493,6 +4919,310 @@
     "resolution": null
   },
   {
+    "key": "hsu2011robust",
+    "entry_type": "article",
+    "title": "{Robust Matrix Decomposition With Sparse Corruptions}",
+    "authors": [
+      "Hsu, Daniel",
+      "Kakade, Sham M.",
+      "Zhang, Tong"
+    ],
+    "year": "2011",
+    "venue": "{IEEE Transactions on Information Theory}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "https://doi.org/10.1111/rssb.12407",
+    "entry_type": "article",
+    "title": "{Iterative Alpha Expansion for Estimating Gradient-Sparse Signals From Linear Measurements}",
+    "authors": [
+      "Xu, Sheng",
+      "Fan, Zhou"
+    ],
+    "year": "2021",
+    "venue": "Journal of the Royal Statistical Society: Series B (Statistical Methodology)",
+    "doi": "https://doi.org/10.1111/rssb.12407",
+    "arxiv_id": "1905.06097",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "hu2012fast",
+    "entry_type": "article",
+    "title": "{Fast and Accurate Matrix Completion via Truncated Nuclear Norm Regularization}",
+    "authors": [
+      "Hu, Yao",
+      "Zhang, Debing",
+      "Ye, Jieping",
+      "Li, Xuelong",
+      "He, Xiaofei"
+    ],
+    "year": "2012",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "ishwaran2005spike",
+    "entry_type": "article",
+    "title": "{Spike and Slab Variable Selection: Frequentist and Bayesian Strategies}",
+    "authors": [
+      "Ishwaran, Hemant",
+      "Rao, J Sunil"
+    ],
+    "year": "2005",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": "math/0505633",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "ishwaran2010spikeslab",
+    "entry_type": "article",
+    "title": "{Spikeslab: Prediction and Variable Selection Using Spike and Slab Regression.}",
+    "authors": [
+      "Ishwaran, Hemant",
+      "Kogalur, Udaya B",
+      "Rao, J Sunil"
+    ],
+    "year": "2010",
+    "venue": "R Journal",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "jain2007splitting",
+    "entry_type": "article",
+    "title": "{Splitting and Merging Components of a Nonconjugate Dirichlet Process Mixture Model}",
+    "authors": [
+      "Jain, Sonia",
+      "Neal, Radford M"
+    ],
+    "year": "2007",
+    "venue": "Bayesian Analysis",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "jauch2020monte",
+    "entry_type": "article",
+    "title": "{Monte Carlo Simulation on the Stiefel Manifold via Polar Expansion}",
+    "authors": [
+      "Jauch, Michael",
+      "Hoff, Peter D",
+      "Dunson, David B"
+    ],
+    "year": "2020",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "doi": null,
+    "arxiv_id": "1906.07684",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "jauch2020random",
+    "entry_type": "article",
+    "title": "{Random Orthogonal Matrices and the Cayley Transform}",
+    "authors": [
+      "Jauch, Michael",
+      "Hoff, Peter D",
+      "Dunson, David B"
+    ],
+    "year": "2020",
+    "venue": "Bernoulli",
+    "doi": null,
+    "arxiv_id": "1810.02881",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "jensen1994asymptotic",
+    "entry_type": "article",
+    "title": "{On Asymptotic Normality of Pseudo Likelihood Estimates for Pairwise Interaction Processes}",
+    "authors": [
+      "Jensen, Jens Ledet",
+      "K{\\\"u}nsch, Hans R"
+    ],
+    "year": "1994",
+    "venue": "Annals of the Institute of Statistical Mathematics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "jewell2019testing",
+    "entry_type": "article",
+    "title": "{Testing for a Change in Mean After Changepoint Detection}",
+    "authors": [
+      "Jewell, Sean",
+      "Fearnhead, Paul",
+      "Witten, Daniela"
+    ],
+    "year": "2022",
+    "venue": "Journal of the Royal Statistical Society: Series B: Statistical Methodology",
+    "doi": null,
+    "arxiv_id": "1910.04291",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "ji2010robust",
+    "entry_type": "inproceedings",
+    "title": "{Robust Video Denoising Using Low Rank Matrix Completion}",
+    "authors": [
+      "Ji, Hui",
+      "Liu, Chaoqiang",
+      "Shen, Zuowei",
+      "Xu, Yuhong"
+    ],
+    "year": "2010",
+    "venue": "{2010 IEEE Computer Society Conference on Computer Vision and Pattern Recognition}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "jiang2008gibbs",
+    "entry_type": "article",
+    "title": "{Gibbs Posterior for Variable Selection in High-Dimensional Classification and Data Mining}",
+    "authors": [
+      "Jiang, Wenxin",
+      "Tanner, Martin A"
+    ],
+    "year": "2008",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": "0810.5655",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "jin2021fast",
+    "entry_type": "article",
+    "title": "{Fast Markov Chain Monte Carlo for High-Dimensional Bayesian Regression Models With Shrinkage Priors}",
+    "authors": [
+      "Jin, Rui",
+      "Tan, Aixin"
+    ],
+    "year": "2021",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "doi": null,
+    "arxiv_id": "1903.06964",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "johndrow2015optimal",
+    "entry_type": "article",
+    "title": "{Optimal Approximating Markov Chains for Bayesian Inference}",
+    "authors": [
+      "Johndrow, James E",
+      "Mattingly, Jonathan C",
+      "Mukherjee, Sayan",
+      "Dunson, David"
+    ],
+    "year": "2015",
+    "venue": "arXiv preprint arXiv:1508.03387",
+    "doi": null,
+    "arxiv_id": "1508.03387",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "johndrow2020scalable",
+    "entry_type": "article",
+    "title": "{Scalable Approximate McMc Algorithms for the Horseshoe Prior}",
+    "authors": [
+      "Johndrow, James",
+      "Orenstein, Paulo",
+      "Bhattacharya, Anirban"
+    ],
+    "year": "2020",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "johnson2012bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Model Selection in High-Dimensional Settings}",
+    "authors": [
+      "Johnson, Valen E",
+      "Rossell, David"
+    ],
+    "year": "2012",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "jones2014convergence",
+    "entry_type": "article",
+    "title": "{Convergence of Conditional Metropolis-Hastings Samplers}",
+    "authors": [
+      "Jones, Galin L",
+      "Roberts, Gareth O",
+      "Rosenthal, Jeffrey S"
+    ],
+    "year": "2014",
+    "venue": "Advances in Applied Probability",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "jost2019",
     "entry_type": "article",
     "title": "Hypergraph {L}aplace operators for chemical reaction networks",
@@ -1506,6 +5236,131 @@
     "arxiv_id": "1804.01474",
     "sources": [
       "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "juns1994covariance",
+    "entry_type": "article",
+    "title": "{Covariance Structure of the Gibbs Sampler With Applications to the Comparisons of Estimators and Augmentation Schemes}",
+    "authors": [
+      "Jun S. Liu",
+      "Wing Hung Wong",
+      "Augustine Kong"
+    ],
+    "year": "1994",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "kang2018scalar",
+    "entry_type": "article",
+    "title": "{Scalar-on-Image Regression via the Soft-Thresholded Gaussian Process}",
+    "authors": [
+      "Kang, Jian",
+      "Reich, Brian J",
+      "Staicu, Ana-Maria"
+    ],
+    "year": "2018",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": "1604.03192",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "kastner2019sparse",
+    "entry_type": "article",
+    "title": "{Sparse Bayesian Time-Varying Covariance Estimation in Many Dimensions}",
+    "authors": [
+      "Kastner, Gregor"
+    ],
+    "year": "2019",
+    "venue": "Journal of Econometrics",
+    "doi": null,
+    "arxiv_id": "1608.08468",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "khare2015convex",
+    "entry_type": "article",
+    "title": "{A Convex Pseudolikelihood Framework for High Dimensional Partial Correlation Estimation With Convergence Guarantees}",
+    "authors": [
+      "Khare, Kshitij",
+      "Oh, Sang-Yun",
+      "Rajaratnam, Bala"
+    ],
+    "year": "2015",
+    "venue": "Journal of the Royal Statistical Society: Series B: Statistical Methodology",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "khare2017bayesian",
+    "entry_type": "article",
+    "title": "{A Bayesian Approach for Envelope Models}",
+    "authors": [
+      "Khare, Kshitij",
+      "Pal, Subhadip",
+      "Su, Zhihua"
+    ],
+    "year": "2017",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "kim2009ell_1",
+    "entry_type": "article",
+    "title": "{$L_1$ Trend Filtering}",
+    "authors": [
+      "Kim, Seung-Jean",
+      "Koh, Kwangmoo",
+      "Boyd, Stephen",
+      "Gorinevsky, Dimitry"
+    ],
+    "year": "2009",
+    "venue": "SIAM Review",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "kim2020bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Model Selection With Graph Structured Sparsity}",
+    "authors": [
+      "Kim, Youngseok",
+      "Gao, Chao"
+    ],
+    "year": "2020",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": "1902.03316",
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": "api"
   },
@@ -1562,6 +5417,61 @@
     "resolution": null
   },
   {
+    "key": "kruskal1956shortest",
+    "entry_type": "article",
+    "title": "{On the Shortest Spanning Subtree of a Graph and the Traveling Salesman Problem}",
+    "authors": [
+      "Kruskal, Joseph B"
+    ],
+    "year": "1956",
+    "venue": "Proceedings of the American Mathematical Society",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "kulesza2012determinantal",
+    "entry_type": "article",
+    "title": "{Determinantal Point Processes for MacHine Learning}",
+    "authors": [
+      "Kulesza, Alex",
+      "Taskar, Ben",
+      "others"
+    ],
+    "year": "2012",
+    "venue": "Foundations and Trends in Machine Learning",
+    "doi": null,
+    "arxiv_id": "1207.6083",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "kwon2011efficient",
+    "entry_type": "article",
+    "title": "{An Efficient Stochastic Search for Bayesian Variable Selection With High-Dimensional Correlated Predictors}",
+    "authors": [
+      "Kwon, Deukwoo",
+      "Landi, Maria Teresa",
+      "Vannucci, Marina",
+      "Issaq, Haleem J",
+      "Prieto, DaRue",
+      "Pfeiffer, Ruth M"
+    ],
+    "year": "2011",
+    "venue": "Computational Statistics \\& Data Analysis",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
     "key": "kyng2016",
     "entry_type": "inproceedings",
     "title": "Approximate {G}aussian elimination for {L}aplacians: fast, sparse, and simple",
@@ -1575,6 +5485,43 @@
     "arxiv_id": "1605.02353",
     "sources": [
       "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "kyung2010penalized",
+    "entry_type": "article",
+    "title": "{Penalized Regression, Standard Errors, and Bayesian Lassos}",
+    "authors": [
+      "Kyung, Minjung",
+      "Gill, Jeff",
+      "Ghosh, Malay",
+      "Casella, George"
+    ],
+    "year": "2010",
+    "venue": "{Bayesian Analysis}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "laszkiewicz2022marginal",
+    "entry_type": "inproceedings",
+    "title": "{Marginal Tail-Adaptive Normalizing Flows}",
+    "authors": [
+      "Laszkiewicz, Mike",
+      "Lederer, Johannes",
+      "Fischer, Asja"
+    ],
+    "year": "2022",
+    "venue": "{International Conference on Machine Learning}",
+    "doi": null,
+    "arxiv_id": "2206.10311",
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": "api"
   },
@@ -1613,6 +5560,92 @@
     "resolution": "api"
   },
   {
+    "key": "lee2005profile",
+    "entry_type": "article",
+    "title": "{The Profile Sampler}",
+    "authors": [
+      "Lee, Bee Leng",
+      "Kosorok, Michael R",
+      "Fine, Jason P"
+    ],
+    "year": "2005",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "lee2011auxiliary",
+    "entry_type": "phdthesis",
+    "title": "{On Auxiliary Variables and Many-Core Architectures in Computational Statistics}",
+    "authors": [
+      "Lee, Anthony"
+    ],
+    "year": "2011",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "lee2019unbiased",
+    "entry_type": "article",
+    "title": "{Unbiased Approximations of Products of Expectations}",
+    "authors": [
+      "Lee, Anthony",
+      "Tiberi, Simone",
+      "Zanella, Giacomo"
+    ],
+    "year": "2019",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": "1709.01002",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "legramanti2020bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Cumulative Shrinkage for Infinite Factorizations}",
+    "authors": [
+      "Legramanti, Sirio",
+      "Durante, Daniele",
+      "Dunson, David B"
+    ],
+    "year": "2020",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": "1902.04349",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "lempers1971posterior",
+    "entry_type": "book",
+    "title": "{Posterior Probabilities of Alternative Linear Models}",
+    "authors": [
+      "Lempers, Fred B"
+    ],
+    "year": "1971",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
     "key": "levin2017",
     "entry_type": "book",
     "title": "Markov Chains and Mixing Times",
@@ -1627,6 +5660,115 @@
     "sources": [
       "references",
       "refs"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "levy2018generalizing",
+    "entry_type": "inproceedings",
+    "title": "{Generalizing Hamiltonian Monte Carlo With Neural Networks}",
+    "authors": [
+      "Daniel Levy",
+      "Matt D. Hoffman",
+      "Jascha Sohl-Dickstein"
+    ],
+    "year": "2018",
+    "venue": "{International Conference on Learning Representations}",
+    "doi": null,
+    "arxiv_id": "1711.09268",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "lewis2021bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Restricted Likelihood Methods: Conditioning on Insufficient Statistics in Bayesian Regression (With Discussion)}",
+    "authors": [
+      "Lewis, John R",
+      "MacEachern, Steven N",
+      "Lee, Yoonkyung"
+    ],
+    "year": "2021",
+    "venue": "Bayesian Analysis",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "li2004statistical",
+    "entry_type": "article",
+    "title": "{Statistical Modeling of Complex Backgrounds for Foreground Object Detection}",
+    "authors": [
+      "Li, Liyuan",
+      "Huang, Weimin",
+      "Gu, Irene Yu-Hua",
+      "Tian, Qi"
+    ],
+    "year": "2004",
+    "venue": "IEEE Transactions on Image Processing",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "li2017variable",
+    "entry_type": "article",
+    "title": "{Variable Selection Using Shrinkage Priors}",
+    "authors": [
+      "Li, Hanning",
+      "Pati, Debdeep"
+    ],
+    "year": "2017",
+    "venue": "Computational Statistics \\& Data Analysis",
+    "doi": null,
+    "arxiv_id": "1503.04303",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "li2019graphical",
+    "entry_type": "article",
+    "title": "{The Graphical Horseshoe Estimator for Inverse Covariance Matrices}",
+    "authors": [
+      "Li, Yunfan",
+      "Craig, Bruce A",
+      "Bhadra, Anindya"
+    ],
+    "year": "2019",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "doi": null,
+    "arxiv_id": "1707.06661",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "liang2016adaptive",
+    "entry_type": "article",
+    "title": "{An Adaptive Exchange Algorithm for Sampling from Distributions with Intractable Normalizing Constants}",
+    "authors": [
+      "Liang, Faming",
+      "Jin, Ick Hoon",
+      "Song, Qifan",
+      "Liu, Jun S"
+    ],
+    "year": "2016",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": null
   },
@@ -1648,22 +5790,140 @@
     "resolution": null
   },
   {
-    "key": "loeffler2021",
+    "key": "lin2014bayesian",
     "entry_type": "article",
-    "title": "Optimality of spectral clustering in the {G}aussian mixture model",
+    "title": "{Bayesian Monotone Regression Using Gaussian Process Projection}",
     "authors": [
-      "L{\\\"o}ffler, Matthias",
-      "Zhang, Anderson Y.",
-      "Zhou, Harrison H."
+      "Lin, Lizhen",
+      "Dunson, David B"
     ],
-    "year": "2021",
-    "venue": "Annals of Statistics",
-    "doi": "10.1214/20-AOS2044",
-    "arxiv_id": "1911.00538",
+    "year": "2014",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": "1306.4041",
     "sources": [
-      "references"
+      "own-anticorr",
+      "own-combinatorial"
     ],
     "resolution": "api"
+  },
+  {
+    "key": "linderoth1999computational",
+    "entry_type": "article",
+    "title": "{A Computational Study of Search Strategies for Mixed Integer Programming}",
+    "authors": [
+      "Linderoth, Jeff T",
+      "Savelsbergh, Martin WP"
+    ],
+    "year": "1999",
+    "venue": "INFORMS Journal on Computing",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "lindsay1988composite",
+    "entry_type": "article",
+    "title": "{Composite Likelihood Methods}",
+    "authors": [
+      "Lindsay, Bruce G"
+    ],
+    "year": "1988",
+    "venue": "Contemporary Mathematics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "lindsten2011clustering",
+    "entry_type": "inproceedings",
+    "title": "{Clustering Using Sum-of-Norms Regularization: With Application to Particle Filter Output Computation}",
+    "authors": [
+      "Lindsten, Fredrik",
+      "Ohlsson, Henrik",
+      "Ljung, Lennart"
+    ],
+    "year": "2011",
+    "venue": "{2011 IEEE Statistical Signal Processing Workshop (SSP)}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "linero2018bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Regression Tree Ensembles That Adapt to Smoothness and Sparsity}",
+    "authors": [
+      "Linero, Antonio R",
+      "Yang, Yun"
+    ],
+    "year": "2018",
+    "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "doi": null,
+    "arxiv_id": "1707.09461",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "liu1994collapsed",
+    "entry_type": "article",
+    "title": "{The Collapsed Gibbs Sampler in Bayesian Computations With Applications to a Gene Regulation Problem}",
+    "authors": [
+      "Liu, Jun S"
+    ],
+    "year": "1994",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "livingstone2022barker",
+    "entry_type": "article",
+    "title": "{The Barker Proposal: Combining Robustness and Efficiency in Gradient-Based McMc}",
+    "authors": [
+      "Livingstone, Samuel",
+      "Zanella, Giacomo"
+    ],
+    "year": "2022",
+    "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "doi": null,
+    "arxiv_id": "1908.11812",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "lopes2004bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Model Assessment in Factor Analysis}",
+    "authors": [
+      "Lopes, Hedibert Freitas",
+      "West, Mike"
+    ],
+    "year": "2004",
+    "venue": "Statistica Sinica",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
   },
   {
     "key": "louis2014",
@@ -1683,6 +5943,40 @@
     "resolution": "api"
   },
   {
+    "key": "lovasz1992randomized",
+    "entry_type": "inproceedings",
+    "title": "{On the Randomized Complexity of Volume and Diameter}",
+    "authors": [
+      "Lov{\\'a}sz, L{\\'a}szl{\\'o}",
+      "Simonovits, Mikl{\\'o}s"
+    ],
+    "year": "1992",
+    "venue": "{Proceedings., 33rd Annual Symposium on Foundations of Computer Science}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "lovasz2006fast",
+    "entry_type": "inproceedings",
+    "title": "{Fast Algorithms for Logconcave Functions: Sampling, Rounding, Integration and Optimization}",
+    "authors": [
+      "Lov{\\'a}sz, L{\\'a}szl{\\'o}",
+      "Vempala, Santosh"
+    ],
+    "year": "2006",
+    "venue": "47th Annual IEEE Symposium on Foundations of Computer Science (FOCS 2006)",
+    "doi": "10.1109/FOCS.2006.40",
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "lu2013",
     "entry_type": "article",
     "title": "Spectra of edge-independent random graphs",
@@ -1696,6 +5990,24 @@
     "arxiv_id": "1204.6207",
     "sources": [
       "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "lu2016convex",
+    "entry_type": "article",
+    "title": "{Convex Sparse Spectral Clustering: Single-View to Multi-View}",
+    "authors": [
+      "Lu, Canyi",
+      "Yan, Shuicheng",
+      "Lin, Zhouchen"
+    ],
+    "year": "2016",
+    "venue": "IEEE Transactions on Image Processing",
+    "doi": null,
+    "arxiv_id": "1511.06860",
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": "api"
   },
@@ -1752,6 +6064,108 @@
     "resolution": null
   },
   {
+    "key": "ma2017concave",
+    "entry_type": "article",
+    "title": "{A Concave Pairwise Fusion Approach to Subgroup Analysis}",
+    "authors": [
+      "Ma, Shujie",
+      "Huang, Jian"
+    ],
+    "year": "2017",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": "1508.07045",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "ma2017recursive",
+    "entry_type": "article",
+    "title": "{Recursive Partitioning and Multi-Scale Modeling on Conditional Densities}",
+    "authors": [
+      "Li Ma"
+    ],
+    "year": "2017",
+    "venue": "Electronic Journal of Statistics",
+    "doi": "10.1214/17-EJS1254",
+    "arxiv_id": "1611.04538",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "maclaren2018profile",
+    "entry_type": "article",
+    "title": "{Is Profile Likelihood a True Likelihood? An Argument in Favor}",
+    "authors": [
+      "Maclaren, Oliver J"
+    ],
+    "year": "2018",
+    "venue": "arXiv Preprint arXiv:1801.04369",
+    "doi": null,
+    "arxiv_id": "1801.04369",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "maddison2017the",
+    "entry_type": "inproceedings",
+    "title": "{The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables}",
+    "authors": [
+      "Chris J. Maddison",
+      "Andriy Mnih",
+      "Yee Whye Teh"
+    ],
+    "year": "2017",
+    "venue": "{International Conference on Learning Representations}",
+    "doi": null,
+    "arxiv_id": "1611.00712",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "madigan1995bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Graphical Models for Discrete Data}",
+    "authors": [
+      "Madigan, David",
+      "York, Jeremy",
+      "Allard, Denis"
+    ],
+    "year": "1995",
+    "venue": "International Statistical Review/Revue Internationale De Statistique",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "manrique2014bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Estimation of Discrete Multivariate Latent Structure Models with Structural Zeros}",
+    "authors": [
+      "Manrique-Vallier, Daniel",
+      "Reiter, Jerome P."
+    ],
+    "year": "2014",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "margulis1988",
     "entry_type": "article",
     "title": "Explicit group-theoretic constructions of combinatorial schemes and their applications in the construction of expanders and concentrators",
@@ -1766,6 +6180,23 @@
       "references"
     ],
     "resolution": null
+  },
+  {
+    "key": "martin2022direct",
+    "entry_type": "article",
+    "title": "{Direct Gibbs Posterior Inference on Risk Minimizers: Construction, Concentration, and Calibration}",
+    "authors": [
+      "Martin, Ryan",
+      "Syring, Nicholas"
+    ],
+    "year": "2022",
+    "venue": "arXiv Preprint arXiv:2203.09381",
+    "doi": null,
+    "arxiv_id": "2203.09381",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
   },
   {
     "key": "massoulie2014",
@@ -1784,6 +6215,130 @@
     "resolution": "api"
   },
   {
+    "key": "meier2008group",
+    "entry_type": "article",
+    "title": "{The Group Lasso for Logistic Regression}",
+    "authors": [
+      "Meier, Lukas",
+      "Van De Geer, Sara",
+      "B{\\\"u}hlmann, Peter"
+    ],
+    "year": "2008",
+    "venue": "Journal of the Royal Statistical Society: Series B (Statistical Methodology)",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "meinshausen2006high",
+    "entry_type": "article",
+    "title": "{High-Dimensional Graphs and Variable Selection With the Lasso}",
+    "authors": [
+      "Meinshausen, Nicolai",
+      "B{\\\"u}hlmann, Peter"
+    ],
+    "year": "2006",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": "math/0608017",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "miller2014inconsistency",
+    "entry_type": "article",
+    "title": "{Inconsistency of Pitman-Yor Process Mixtures for the Number of Components}",
+    "authors": [
+      "Miller, Jeffrey W",
+      "Harrison, Matthew T"
+    ],
+    "year": "2014",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": "1309.0024",
+    "sources": [
+      "own-anticorr",
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "miller2017variational",
+    "entry_type": "inproceedings",
+    "title": "{Variational Boosting: Iteratively Refining Posterior Approximations}",
+    "authors": [
+      "Miller, Andrew C",
+      "Foti, Nicholas J",
+      "Adams, Ryan P"
+    ],
+    "year": "2017",
+    "venue": "{International Conference on Machine Learning}",
+    "doi": null,
+    "arxiv_id": "1611.06585",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "miller2018mixture",
+    "entry_type": "article",
+    "title": "{Mixture Models With a Prior on the Number of Components}",
+    "authors": [
+      "Miller, Jeffrey W",
+      "Harrison, Matthew T"
+    ],
+    "year": "2018",
+    "venue": "Journal of the American Statistical Association",
+    "doi": "10.1080/01621459.2016.1255636",
+    "arxiv_id": "1502.06241",
+    "sources": [
+      "own-anticorr",
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "miller2021asymptotic",
+    "entry_type": "article",
+    "title": "{Asymptotic Normality, Concentration, and Coverage of Generalized Posteriors}",
+    "authors": [
+      "Miller, Jeffrey W"
+    ],
+    "year": "2021",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": "1907.09611",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "mitchell1988bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Variable Selection in Linear Regression}",
+    "authors": [
+      "Mitchell, Toby J",
+      "Beauchamp, John J"
+    ],
+    "year": "1988",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "mohar1989",
     "entry_type": "article",
     "title": "Isoperimetric numbers of graphs",
@@ -1796,6 +6351,90 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "moller2006efficient",
+    "entry_type": "article",
+    "title": "{An Efficient Markov Chain Monte Carlo Method for Distributions with Intractable Normalising Constants}",
+    "authors": [
+      "M{\\o}ller, Jesper",
+      "Pettitt, Anthony N",
+      "Reeves, Robert",
+      "Berthelsen, Kasper K"
+    ],
+    "year": "2006",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "molstad2018shrinking",
+    "entry_type": "article",
+    "title": "{Shrinking Characteristics of Precision Matrix Estimators}",
+    "authors": [
+      "Molstad, Aaron J",
+      "Rothman, Adam J"
+    ],
+    "year": "2018",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": "1704.04820",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "moreau1962fonctions",
+    "entry_type": "article",
+    "title": "{Fonctions Convexes Duales Et Points Proximaux Dans Un Espace Hilbertien}",
+    "authors": [
+      "Moreau, Jean Jacques"
+    ],
+    "year": "1962",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "morgan2016geometric",
+    "entry_type": "book",
+    "title": "{G}eometric {M}easure {T}heory: A {B}eginner's {G}uide",
+    "authors": [
+      "Morgan, Frank"
+    ],
+    "year": null,
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "morrey2009multiple",
+    "entry_type": "book",
+    "title": "{Multiple Integrals in the Calculus of Variations}",
+    "authors": [
+      "Morrey Jr, Charles Bradfield"
+    ],
+    "year": "2009",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": null
   },
@@ -1836,22 +6475,160 @@
     "resolution": "api"
   },
   {
-    "key": "ng2002",
-    "entry_type": "incollection",
-    "title": "On spectral clustering: analysis and an algorithm",
+    "key": "murphy2000profile",
+    "entry_type": "article",
+    "title": "{On Profile Likelihood}",
     "authors": [
-      "Ng, Andrew Y.",
-      "Jordan, Michael I.",
-      "Weiss, Yair"
+      "Murphy, Susan A",
+      "Van der Vaart, Aad W"
     ],
-    "year": "2002",
-    "venue": "Advances in Neural Information Processing Systems 14",
+    "year": "2000",
+    "venue": "Journal of the American Statistical Association",
     "doi": null,
     "arxiv_id": null,
     "sources": [
-      "references"
+      "own-combinatorial"
     ],
     "resolution": null
+  },
+  {
+    "key": "murray2006mcmc",
+    "entry_type": "inproceedings",
+    "title": "{MCMC for Doubly-Intractable Distributions}",
+    "authors": [
+      "Murray, Iain",
+      "Ghahramani, Zoubin",
+      "MacKay, David J. C."
+    ],
+    "year": "2006",
+    "venue": "{Proceedings of the Twenty-Second Conference on Uncertainty in Artificial Intelligence}",
+    "doi": null,
+    "arxiv_id": "1206.6848",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "natarovskii2021geometric",
+    "entry_type": "inproceedings",
+    "title": "{Geometric Convergence of Elliptical Slice Sampling}",
+    "authors": [
+      "Natarovskii, Viacheslav",
+      "Rudolf, Daniel",
+      "Sprungk, Bj{\\\"o}rn"
+    ],
+    "year": "2021",
+    "venue": "{International Conference on Machine Learning}",
+    "doi": null,
+    "arxiv_id": "2105.03308",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "neal2003slice",
+    "entry_type": "article",
+    "title": "{Slice Sampling}",
+    "authors": [
+      "Neal, Radford M"
+    ],
+    "year": "2003",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": "physics/0009028",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "neal2011mcmc",
+    "entry_type": "incollection",
+    "title": "{MCMC Using Hamiltonian Dynamics}",
+    "authors": [
+      "Neal, Radford M."
+    ],
+    "year": "2011",
+    "venue": "{Handbook of Markov Chain Monte Carlo}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "nesterov1983method",
+    "entry_type": "inproceedings",
+    "title": "{A Method of Solving a Convex Programming Problem With Convergence Rate $O(1/k^2)$}",
+    "authors": [
+      "Nesterov, Yurii Evgen'evich"
+    ],
+    "year": "1983",
+    "venue": "{Doklady Akademii Nauk}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "newton1994approximate",
+    "entry_type": "article",
+    "title": "{Approximate Bayesian Inference with the Weighted Likelihood Bootstrap}",
+    "authors": [
+      "Newton, Michael A.",
+      "Raftery, Adrian E."
+    ],
+    "year": "1994",
+    "venue": "Journal of the Royal Statistical Society: Series B (Methodological)",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "nishimura2020discontinuous",
+    "entry_type": "article",
+    "title": "{Discontinuous Hamiltonian Monte Carlo for Discrete Parameters and Discontinuous Likelihoods}",
+    "authors": [
+      "Nishimura, Akihiko",
+      "Dunson, David B",
+      "Lu, Jianfeng"
+    ],
+    "year": "2020",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": "1705.08510",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "nishimura2022prior",
+    "entry_type": "article",
+    "title": "{Prior-Preconditioned Conjugate Gradient Method for Accelerated Gibbs Sampling in “Large N, Large P” Bayesian Sparse Regression}",
+    "authors": [
+      "Nishimura, Akihiko",
+      "Suchard, Marc A"
+    ],
+    "year": "2022",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": "1810.12437",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
   },
   {
     "key": "oliveira2010",
@@ -1890,6 +6667,152 @@
     "resolution": "api"
   },
   {
+    "key": "otazo2015low",
+    "entry_type": "article",
+    "title": "{Low-Rank Plus Sparse Matrix Decomposition for Accelerated Dynamic MRI With Separation of Background and Dynamic Components}",
+    "authors": [
+      "Otazo, Ricardo",
+      "Candes, Emmanuel",
+      "Sodickson, Daniel K"
+    ],
+    "year": "2015",
+    "venue": "Magnetic Resonance in Medicine",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "overton1992sum",
+    "entry_type": "article",
+    "title": "{On the Sum of the Largest Eigenvalues of a Symmetric Matrix}",
+    "authors": [
+      "Overton, Michael L.",
+      "Womersley, Robert S."
+    ],
+    "year": "1992",
+    "venue": "SIAM Journal on Matrix Analysis and Applications",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "paganin2021centered",
+    "entry_type": "article",
+    "title": "{Centered Partition Processes: Informative Priors for Clustering (With Discussion)}",
+    "authors": [
+      "Paganin, Sally",
+      "Herring, Amy H",
+      "Olshan, Andrew F",
+      "Dunson, David B"
+    ],
+    "year": "2021",
+    "venue": "Bayesian Analysis",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "pakman2013auxiliary",
+    "entry_type": "article",
+    "title": "{Auxiliary-Variable Exact Hamiltonian Monte Carlo Samplers for Binary Distributions}",
+    "authors": [
+      "Pakman, Ari",
+      "Paninski, Liam"
+    ],
+    "year": "2013",
+    "venue": "arXiv Preprint arXiv:1311.2166",
+    "doi": null,
+    "arxiv_id": "1311.2166",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "papamakarios2021normalizing",
+    "entry_type": "article",
+    "title": "{Normalizing Flows for Probabilistic Modeling and Inference}",
+    "authors": [
+      "Papamakarios, George",
+      "Nalisnick, Eric",
+      "Rezende, Danilo Jimenez",
+      "Mohamed, Shakir",
+      "Lakshminarayanan, Balaji"
+    ],
+    "year": "2021",
+    "venue": "Journal of Machine Learning Research",
+    "doi": null,
+    "arxiv_id": "1912.02762",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "parikh2014proximal",
+    "entry_type": "article",
+    "title": "{Proximal Algorithms}",
+    "authors": [
+      "Parikh, Neal",
+      "Boyd, Stephen"
+    ],
+    "year": "2014",
+    "venue": "Foundations and Trends in Optimization",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "park2008bayesian",
+    "entry_type": "article",
+    "title": "{The Bayesian Lasso}",
+    "authors": [
+      "Park, Trevor",
+      "Casella, George"
+    ],
+    "year": "2008",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "patra2018constrained",
+    "entry_type": "article",
+    "title": "{Constrained Bayesian Inference Through Posterior Projections}",
+    "authors": [
+      "Sen, Deborshee",
+      "Patra, Sayan",
+      "Dunson, David B."
+    ],
+    "year": "2018",
+    "venue": "arXiv Preprint arXiv:1812.05741",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "pearl2009",
     "entry_type": "book",
     "title": "Causality: Models, Reasoning, and Inference",
@@ -1906,6 +6829,57 @@
     "resolution": null
   },
   {
+    "key": "pereyra2016proximal",
+    "entry_type": "article",
+    "title": "{Proximal Markov Chain Monte Carlo Algorithms}",
+    "authors": [
+      "Pereyra, Marcelo"
+    ],
+    "year": "2016",
+    "venue": "Statistics and Computing",
+    "doi": null,
+    "arxiv_id": "1306.0187",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "petris2003geometric",
+    "entry_type": "article",
+    "title": "{A Geometric Approach to Transdimensional Markov Chain Monte Carlo}",
+    "authors": [
+      "Petris, Giovanni",
+      "Tardella, Luca"
+    ],
+    "year": "2003",
+    "venue": "Canadian Journal of Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "piironen2017sparsity",
+    "entry_type": "article",
+    "title": "{Sparsity Information and Regularization in the Horseshoe and Other Shrinkage Priors}",
+    "authors": [
+      "Piironen, Juho",
+      "Vehtari, Aki"
+    ],
+    "year": "2017",
+    "venue": "Electronic Journal of Statistics",
+    "doi": null,
+    "arxiv_id": "1707.01694",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
     "key": "pitman2018",
     "entry_type": "article",
     "title": "Tree formulas, mean first passage times and {K}emeny's constant of a {M}arkov chain",
@@ -1919,6 +6893,164 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "plummer2006coda",
+    "entry_type": "article",
+    "title": "{CODA: Convergence Diagnosis and Output Analysis for McMc}",
+    "authors": [
+      "Plummer, Martyn",
+      "Best, Nicky",
+      "Cowles, Kate",
+      "Vines, Karen",
+      "others"
+    ],
+    "year": "2006",
+    "venue": "R News",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "poliquin1996generalized",
+    "entry_type": "article",
+    "title": "{Generalized Hessian Properties of Regularized Nonsmooth Functions}",
+    "authors": [
+      "Poliquin, Ren{\\'e} A",
+      "Rockafellar, R Tyrrell"
+    ],
+    "year": "1996",
+    "venue": "SIAM Journal on Optimization",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "polson2010shrink",
+    "entry_type": "article",
+    "title": "{Shrink Globally, Act Locally: Sparse Bayesian Regularization and Prediction}",
+    "authors": [
+      "Polson, Nicholas G",
+      "Scott, James G"
+    ],
+    "year": "2010",
+    "venue": "Bayesian Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "polson2012half",
+    "entry_type": "article",
+    "title": "{On the Half-Cauchy Prior for a Global Scale Parameter}",
+    "authors": [
+      "Polson, Nicholas G",
+      "Scott, James G"
+    ],
+    "year": "2012",
+    "venue": "Bayesian Analysis",
+    "doi": null,
+    "arxiv_id": "1104.4937",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "polson2013bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Inference for Logistic Models Using P{\\'o}lya--Gamma Latent Variables}",
+    "authors": [
+      "Polson, Nicholas G",
+      "Scott, James G",
+      "Windle, Jesse"
+    ],
+    "year": "2013",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "polson2015proximal",
+    "entry_type": "article",
+    "title": "{Proximal Algorithms in Statistics and Machine Learning}",
+    "authors": [
+      "Polson, Nicholas G",
+      "Scott, James G",
+      "Willard, Brandon T",
+      "others"
+    ],
+    "year": "2015",
+    "venue": "Statistical Science",
+    "doi": null,
+    "arxiv_id": "1502.03175",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "polson2016mixtures",
+    "entry_type": "article",
+    "title": "{Mixtures, Envelopes and Hierarchical Duality}",
+    "authors": [
+      "Polson, Nicholas G",
+      "Scott, James G"
+    ],
+    "year": "2016",
+    "venue": "Journal of the Royal Statistical Society: Series B: Statistical Methodology",
+    "doi": null,
+    "arxiv_id": "1406.0177",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "preiss1987geometry",
+    "entry_type": "article",
+    "title": "{Geometry of Measures in Rn: Distribution, Rectifiability, and Densities}",
+    "authors": [
+      "Preiss, David"
+    ],
+    "year": "1987",
+    "venue": "Annals of Mathematics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "prim1957shortest",
+    "entry_type": "article",
+    "title": "{Shortest Connection Networks and Some Generalizations}",
+    "authors": [
+      "Prim, Robert Clay"
+    ],
+    "year": "1957",
+    "venue": "The Bell System Technical Journal",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": null
   },
@@ -1941,6 +7073,176 @@
     "resolution": null
   },
   {
+    "key": "raskutti2011minimax",
+    "entry_type": "article",
+    "title": "{Minimax Rates of Estimation for High-Dimensional Linear Regression Over $L_q$-Balls}",
+    "authors": [
+      "Raskutti, Garvesh",
+      "Wainwright, Martin J",
+      "Yu, Bin"
+    ],
+    "year": "2011",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "rigon2020generalized",
+    "entry_type": "article",
+    "title": "{A Generalized Bayes Framework for Probabilistic Clustering}",
+    "authors": [
+      "Rigon, Tommaso",
+      "Herring, Amy H",
+      "Dunson, David B"
+    ],
+    "year": "2022",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": "2006.05451",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "robert1995convergencecontrol",
+    "entry_type": "article",
+    "title": "{Convergence Control Methods for Markov Chain Monte Carlo Algorithms}",
+    "authors": [
+      "Christian P. Robert"
+    ],
+    "year": "1995",
+    "venue": "Statistical Science",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "robert_monte_2004",
+    "entry_type": "book",
+    "title": "{Monte {Carlo} Statistical Methods}",
+    "authors": [
+      "Robert, Christian P.",
+      "Casella, George"
+    ],
+    "year": "2004",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "roberts1994geometric",
+    "entry_type": "article",
+    "title": "{On the Geometric Convergence of the Gibbs Sampler}",
+    "authors": [
+      "Roberts, Gareth O",
+      "Polson, Nicholas G"
+    ],
+    "year": "1994",
+    "venue": "Journal of the Royal Statistical Society: Series B (Methodological)",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "roberts1994simple",
+    "entry_type": "article",
+    "title": "{Simple Conditions for the Convergence of the Gibbs Sampler and Metropolis-Hastings Algorithms}",
+    "authors": [
+      "Roberts, Gareth O",
+      "Smith, Adrian FM"
+    ],
+    "year": "1994",
+    "venue": "Stochastic Processes and Their Applications",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "roberts1998optimal",
+    "entry_type": "article",
+    "title": "{Optimal Scaling of Discrete Approximations to Langevin Diffusions}",
+    "authors": [
+      "Roberts, Gareth O",
+      "Rosenthal, Jeffrey S"
+    ],
+    "year": "1998",
+    "venue": "Journal of the Royal Statistical Society: Series B (Statistical Methodology)",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "roberts1999convergence",
+    "entry_type": "article",
+    "title": "{Convergence of Slice Sampler Markov Chains}",
+    "authors": [
+      "Roberts, Gareth O",
+      "Rosenthal, Jeffrey S"
+    ],
+    "year": "1999",
+    "venue": "Journal of the Royal Statistical Society: Series B (Statistical Methodology)",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "roberts2004general",
+    "entry_type": "article",
+    "title": "{General State Space Markov Chains and MCMC Algorithms}",
+    "authors": [
+      "Gareth O. Roberts",
+      "Jeffrey S. Rosenthal"
+    ],
+    "year": "2004",
+    "venue": "Probability Surveys",
+    "doi": "10.1214/154957804100000024",
+    "arxiv_id": "math/0404033",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "rockova2020semi",
+    "entry_type": "inproceedings",
+    "title": "{On Semi-Parametric Inference for BART}",
+    "authors": [
+      "Rockov{\\'a}, Veronika"
+    ],
+    "year": "2020",
+    "venue": "{International Conference on Machine Learning}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "rodriguez2002",
     "entry_type": "article",
     "title": "On the {L}aplacian eigenvalues and metric parameters of hypergraphs",
@@ -1955,6 +7257,145 @@
       "references"
     ],
     "resolution": null
+  },
+  {
+    "key": "rodriguez2010latent",
+    "entry_type": "article",
+    "title": "{Latent Stick-Breaking Processes}",
+    "authors": [
+      "Rodr{\\'\\i}guez, Abel",
+      "Dunson, David B",
+      "Gelfand, Alan E"
+    ],
+    "year": "2010",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "rosenthal2001deinitializing",
+    "entry_type": "article",
+    "title": "{Markov Chains and De-Initializing Processes}",
+    "authors": [
+      "Gareth O. Roberts",
+      "Jeffrey S. Rosenthal"
+    ],
+    "year": "2001",
+    "venue": "Scandinavian Journal of Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "rossky1978brownian",
+    "entry_type": "article",
+    "title": "{Brownian Dynamics as Smart Monte Carlo Simulation}",
+    "authors": [
+      "Rossky, Peter J",
+      "Doll, Jimmie D",
+      "Friedman, Harold L"
+    ],
+    "year": "1978",
+    "venue": "The Journal of Chemical Physics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "roualdes2015bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Trend Filtering}",
+    "authors": [
+      "Roualdes, Edward A"
+    ],
+    "year": "2015",
+    "venue": "arXiv Preprint arXiv:1505.07710",
+    "doi": null,
+    "arxiv_id": "1505.07710",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "rovckova2018spike",
+    "entry_type": "article",
+    "title": "{The Spike-and-Slab Lasso}",
+    "authors": [
+      "Ro{{c}}kov{\\'a}, Veronika",
+      "George, Edward I"
+    ],
+    "year": "2018",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "rue2009approximate",
+    "entry_type": "article",
+    "title": "{Approximate Bayesian Inference for Latent Gaussian Models by Using Integrated Nested Laplace Approximations}",
+    "authors": [
+      "Rue, H{\\aa}vard",
+      "Martino, Sara",
+      "Chopin, Nicolas"
+    ],
+    "year": "2009",
+    "venue": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "saarela2011method",
+    "entry_type": "article",
+    "title": "{A Method for Bayesian Monotonic Multiple Regression}",
+    "authors": [
+      "Saarela, Olli",
+      "Arjas, Elja"
+    ],
+    "year": "2011",
+    "venue": "{Scandinavian Journal of Statistics}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "salomond2017risk",
+    "entry_type": "article",
+    "title": "{Risk Quantification for the Thresholding Rule for Multiple Testing Using Gaussian Scale Mixtures}",
+    "authors": [
+      "Salomond, Jean-Bernard"
+    ],
+    "year": "2017",
+    "venue": "arXiv Preprint arXiv:1711.08705",
+    "doi": null,
+    "arxiv_id": "1711.08705",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
   },
   {
     "key": "schild2018",
@@ -1973,6 +7414,163 @@
     "resolution": "api"
   },
   {
+    "key": "schreck2015shrinkage",
+    "entry_type": "article",
+    "title": "{A Shrinkage-Thresholding Metropolis Adjusted Langevin Algorithm for Bayesian Variable Selection}",
+    "authors": [
+      "Schreck, Amandine",
+      "Fort, Gersende",
+      "Le Corff, Sylvain",
+      "Moulines, Eric"
+    ],
+    "year": "2015",
+    "venue": "IEEE Journal of Selected Topics in Signal Processing",
+    "doi": null,
+    "arxiv_id": "1312.5658",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "schrijver1998theory",
+    "entry_type": "book",
+    "title": "Theory of Linear and Integer Programming",
+    "authors": [
+      "Schrijver, Alexander"
+    ],
+    "year": "1998",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "schwartz1965onbayes",
+    "entry_type": "article",
+    "title": "{On Bayes Procedures}",
+    "authors": [
+      "Schwartz, Lorraine"
+    ],
+    "year": "1965",
+    "venue": "Zeitschrift f{\\\"u}r Wahrscheinlichkeitstheorie und Verwandte Gebiete",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "scornet2015consistency",
+    "entry_type": "article",
+    "title": "{Consistency of random forests}",
+    "authors": [
+      "Erwan Scornet",
+      "G{\\'e}rard Biau",
+      "Jean-Philippe Vert"
+    ],
+    "year": "2015",
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/15-AOS1321",
+    "arxiv_id": "1405.2881",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "scott2014predicting",
+    "entry_type": "article",
+    "title": "{Predicting the Present With Bayesian Structural Time Series}",
+    "authors": [
+      "Scott, Steven L",
+      "Varian, Hal R"
+    ],
+    "year": "2014",
+    "venue": "International Journal of Mathematical Modelling and Numerical Optimisation",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "sen2018constrained",
+    "entry_type": "article",
+    "title": "{Constrained Inference Through Posterior Projections}",
+    "authors": [
+      "Sen, Deborshee",
+      "Patra, Sayan",
+      "Dunson, David"
+    ],
+    "year": "2018",
+    "venue": "arXiv Preprint arXiv:1812.05741",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "sen2020bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Neural Networks and Dimensionality Reduction}",
+    "authors": [
+      "Sen, Deborshee",
+      "Papamarkou, Theodore",
+      "Dunson, David"
+    ],
+    "year": "2020",
+    "venue": "arXiv Preprint arXiv:2008.08044",
+    "doi": null,
+    "arxiv_id": "2008.08044",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "severini1992profile",
+    "entry_type": "article",
+    "title": "{Profile Likelihood and Conditionally Parametric Models}",
+    "authors": [
+      "Severini, Thomas A",
+      "Wong, Wing Hung"
+    ],
+    "year": "1992",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "shen2008sparse",
+    "entry_type": "article",
+    "title": "{Sparse Principal Component Analysis via Regularized Low Rank Matrix Approximation}",
+    "authors": [
+      "Shen, Haipeng",
+      "Huang, Jianhua Z."
+    ],
+    "year": "2008",
+    "venue": "{Journal of Multivariate Analysis}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "shi2000",
     "entry_type": "article",
     "title": "Normalized cuts and image segmentation",
@@ -1988,6 +7586,78 @@
       "references"
     ],
     "resolution": null
+  },
+  {
+    "key": "shimamura2019bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Generalized Fused Lasso Modeling via NEG Distribution}",
+    "authors": [
+      "Shimamura, Kaito",
+      "Ueki, Masao",
+      "Kawano, Shuichi",
+      "Konishi, Sadanori"
+    ],
+    "year": "2019",
+    "venue": "{Communications in Statistics-Theory and Methods}",
+    "doi": null,
+    "arxiv_id": "1602.04910",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "shin2020functional",
+    "entry_type": "article",
+    "title": "{Functional Horseshoe Priors for Subspace Shrinkage}",
+    "authors": [
+      "Shin, Minsuk",
+      "Bhattacharya, Anirban",
+      "Johnson, Valen E"
+    ],
+    "year": "2020",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": "1606.05021",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "shin2021neuronized",
+    "entry_type": "article",
+    "title": "{Neuronized Priors for Bayesian Sparse Linear Regression}",
+    "authors": [
+      "Shin, Minsuk",
+      "Liu, Jun S"
+    ],
+    "year": "2021",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": "1810.00141",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "shojaie2010penalized",
+    "entry_type": "article",
+    "title": "{Penalized Likelihood Methods for Estimation of Sparse High-Dimensional Directed Acyclic Graphs}",
+    "authors": [
+      "Shojaie, Ali",
+      "Michailidis, George"
+    ],
+    "year": "2010",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": "0911.5439",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
   },
   {
     "key": "shubin1994",
@@ -2039,6 +7709,24 @@
     "resolution": null
   },
   {
+    "key": "sinha2003bayesian",
+    "entry_type": "article",
+    "title": "{A Bayesian Justification of Cox's Partial Likelihood}",
+    "authors": [
+      "Sinha, Debajyoti",
+      "Ibrahim, Joseph G",
+      "Chen, Ming-Hui"
+    ],
+    "year": "2003",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "smith1941",
     "entry_type": "article",
     "title": "On unicursal paths in a network of degree 4",
@@ -2052,6 +7740,74 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "smith1984efficient",
+    "entry_type": "article",
+    "title": "{Efficient Monte Carlo Procedures for Generating Points Uniformly Distributed Over Bounded Regions}",
+    "authors": [
+      "Smith, Robert L."
+    ],
+    "year": "1984",
+    "venue": "Operations Research",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "song2017nearly",
+    "entry_type": "article",
+    "title": "{Nearly Optimal Bayesian Shrinkage for High Dimensional Regression}",
+    "authors": [
+      "Song, Qifan",
+      "Liang, Faming"
+    ],
+    "year": "2017",
+    "venue": "arXiv Preprint arXiv:1712.08964",
+    "doi": null,
+    "arxiv_id": "1712.08964",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "song2017nice",
+    "entry_type": "inproceedings",
+    "title": "{A-Nice-Mc: Adversarial Training for McMc}",
+    "authors": [
+      "Song, Jiaming",
+      "Zhao, Shengjia",
+      "Ermon, Stefano"
+    ],
+    "year": "2017",
+    "venue": "{Advances in Neural Information Processing Systems}",
+    "doi": null,
+    "arxiv_id": "1706.07561",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "spall1992multivariate",
+    "entry_type": "article",
+    "title": "{Multivariate Stochastic Approximation Using a Simultaneous Perturbation Gradient Approximation}",
+    "authors": [
+      "Spall, James C",
+      "others"
+    ],
+    "year": "1992",
+    "venue": "{IEEE Transactions on Automatic Control}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": null
   },
@@ -2139,6 +7895,24 @@
     "resolution": null
   },
   {
+    "key": "sriram2013posterior",
+    "entry_type": "article",
+    "title": "{Posterior Consistency of Bayesian Quantile Regression Based on the Misspecified Asymmetric Laplace Density}",
+    "authors": [
+      "Sriram, Karthik",
+      "Ramamoorthi, R. V.",
+      "Ghosh, Pulak"
+    ],
+    "year": "2013",
+    "venue": "Bayesian Analysis",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "stanley1999",
     "entry_type": "book",
     "title": "Enumerative Combinatorics, Volume~2",
@@ -2151,6 +7925,23 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "tadesse2021handbook",
+    "entry_type": "book",
+    "title": "{Handbook of Bayesian Variable Selection}",
+    "authors": [
+      "Tadesse, Mahlet G",
+      "Vannucci, Marina"
+    ],
+    "year": "2021",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
     ],
     "resolution": null
   },
@@ -2173,6 +7964,58 @@
     "resolution": "bib"
   },
   {
+    "key": "tan2015statistical",
+    "entry_type": "article",
+    "title": "{Statistical Properties of Convex Clustering}",
+    "authors": [
+      "Tan, Kean Ming",
+      "Witten, Daniela"
+    ],
+    "year": "2015",
+    "venue": "Electronic Journal of Statistics",
+    "doi": null,
+    "arxiv_id": "1503.08340",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "tanner1987calculation",
+    "entry_type": "article",
+    "title": "{The Calculation of Posterior Distributions by Data Augmentation}",
+    "authors": [
+      "Tanner, Martin A",
+      "Wong, Wing Hung"
+    ],
+    "year": "1987",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "tardos1985strongly",
+    "entry_type": "article",
+    "title": "{A Strongly Polynomial Minimum Cost Circulation Algorithm}",
+    "authors": [
+      "Tardos, {\\'E}va"
+    ],
+    "year": "1985",
+    "venue": "Combinatorica",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "tetali1991",
     "entry_type": "article",
     "title": "Random walks and the effective resistance of networks",
@@ -2185,6 +8028,118 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "thomas2021learning",
+    "entry_type": "article",
+    "title": "{Learning Hamiltonian Monte Carlo in R}",
+    "authors": [
+      "Thomas, Samuel",
+      "Tu, Wanzhu"
+    ],
+    "year": "2021",
+    "venue": "The American Statistician",
+    "doi": null,
+    "arxiv_id": "2006.16194",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "thompson2011slice",
+    "entry_type": "book",
+    "title": "{Slice Sampling With Multivariate Steps}",
+    "authors": [
+      "Thompson, Madeleine"
+    ],
+    "year": "2011",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "tibshirani1996regression",
+    "entry_type": "article",
+    "title": "{Regression Shrinkage and Selection via the Lasso}",
+    "authors": [
+      "Tibshirani, Robert"
+    ],
+    "year": "1996",
+    "venue": "Journal of the Royal Statistical Society: Series B (Statistical Methodology)",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "tibshirani2005sparsity",
+    "entry_type": "article",
+    "title": "{Sparsity and Smoothness via the Fused Lasso}",
+    "authors": [
+      "Tibshirani, Robert",
+      "Saunders, Michael",
+      "Rosset, Saharon",
+      "Zhu, Ji",
+      "Knight, Keith"
+    ],
+    "year": "2005",
+    "venue": "Journal of the Royal Statistical Society: Series B (Statistical Methodology)",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "tibshirani2011solution",
+    "entry_type": "article",
+    "title": "{The Solution Path of the Generalized Lasso}",
+    "authors": [
+      "Tibshirani, Ryan J",
+      "Taylor, Jonathan",
+      "others"
+    ],
+    "year": "2011",
+    "venue": "{The Annals of Statistics}",
+    "doi": null,
+    "arxiv_id": "1005.1971",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "tikhonov2020joint",
+    "entry_type": "article",
+    "title": "{Joint Species Distribution Modelling With the R-Package Hmsc}",
+    "authors": [
+      "Tikhonov, Gleb",
+      "Opedal, {\\O}ystein H",
+      "Abrego, Nerea",
+      "Lehikoinen, Aleksi",
+      "de Jonge, Melinda MJ",
+      "Oksanen, Jari",
+      "Ovaskainen, Otso"
+    ],
+    "year": "2020",
+    "venue": "Methods in Ecology and Evolution",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
     ],
     "resolution": null
   },
@@ -2205,6 +8160,22 @@
     "resolution": "api"
   },
   {
+    "key": "tseng1993dual",
+    "entry_type": "article",
+    "title": "{Dual Coordinate Ascent Methods for Non-Strictly Convex Minimization}",
+    "authors": [
+      "Tseng, Paul"
+    ],
+    "year": "1993",
+    "venue": "Mathematical Programming",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
     "key": "tutte1948",
     "entry_type": "article",
     "title": "The dissection of equilateral triangles into equilateral triangles",
@@ -2222,6 +8193,29 @@
     "resolution": null
   },
   {
+    "key": "van2013wu",
+    "entry_type": "article",
+    "title": "{The WU-Minn Human Connectome Project: An Overview}",
+    "authors": [
+      "Van Essen, David C",
+      "Smith, Stephen M",
+      "Barch, Deanna M",
+      "Behrens, Timothy EJ",
+      "Yacoub, Essa",
+      "Ugurbil, Kamil",
+      "Wu-Minn HCP Consortium",
+      "others"
+    ],
+    "year": "2013",
+    "venue": "Neuroimage",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
     "key": "vanaardenne1951",
     "entry_type": "article",
     "title": "Circuits and trees in oriented linear graphs",
@@ -2235,6 +8229,23 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "vandenberghe1996semidefinite",
+    "entry_type": "article",
+    "title": "{Semidefinite Programming}",
+    "authors": [
+      "Vandenberghe, Lieven",
+      "Boyd, Stephen"
+    ],
+    "year": "1996",
+    "venue": "SIAM Review",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": null
   },
@@ -2258,6 +8269,107 @@
     "resolution": "api"
   },
   {
+    "key": "vanderPasvanderVaart2018",
+    "entry_type": "article",
+    "title": "{B}ayesian Community Detection",
+    "authors": [
+      "van der Pas, S. L.",
+      "van der Vaart, A. W."
+    ],
+    "year": "2018",
+    "venue": "Bayesian Analysis",
+    "doi": "10.1214/17-BA1078",
+    "arxiv_id": "1608.04242",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "vanderVaartvanZanten2007",
+    "entry_type": "article",
+    "title": "Bayesian Inference with Rescaled {G}aussian Process Priors",
+    "authors": [
+      "van der Vaart, Aad W.",
+      "van Zanten, J. Harry"
+    ],
+    "year": "2007",
+    "venue": "Electronic Journal of Statistics",
+    "doi": "10.1214/07-EJS098",
+    "arxiv_id": "0710.3679",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "vanderVaartvanZanten2009",
+    "entry_type": "article",
+    "title": "Adaptive {B}ayesian Estimation Using a {G}aussian Random Field with Inverse Gamma Bandwidth",
+    "authors": [
+      "van der Vaart, Aad W.",
+      "van Zanten, J. Harry"
+    ],
+    "year": "2009",
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/08-AOS678",
+    "arxiv_id": "0908.3556",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "varin2011overview",
+    "entry_type": "article",
+    "title": "{An Overview of Composite Likelihood Methods}",
+    "authors": [
+      "Varin, Cristiano",
+      "Reid, Nancy",
+      "Firth, David"
+    ],
+    "year": "2011",
+    "venue": "Statistica Sinica",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "vermunt1997general",
+    "entry_type": "article",
+    "title": "{LEM: A General Program for the Analysis of Categorical Data}",
+    "authors": [
+      "Vermunt, Jeroen K"
+    ],
+    "year": "1997",
+    "venue": "Tilburg University",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "vershynin2018high",
+    "entry_type": "book",
+    "title": "{High-Dimensional Probability: An Introduction With Applications in Data Science}",
+    "authors": [
+      "Vershynin, Roman"
+    ],
+    "year": "2018",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
     "key": "vishnoi2013",
     "entry_type": "article",
     "title": "{$Lx = b$}: {L}aplacian solvers and their algorithmic applications",
@@ -2274,18 +8386,73 @@
     "resolution": null
   },
   {
-    "key": "vonluxburg2007",
+    "key": "von2007tutorial",
     "entry_type": "article",
-    "title": "A tutorial on spectral clustering",
+    "title": "{A Tutorial on Spectral Clustering}",
     "authors": [
-      "von Luxburg, Ulrike"
+      "Von Luxburg, Ulrike"
     ],
     "year": "2007",
-    "venue": "Statistics and Computing",
+    "venue": "{Statistics and Computing}",
     "doi": "10.1007/s11222-007-9033-z",
     "arxiv_id": "0711.0189",
     "sources": [
+      "own-combinatorial",
       "references"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "vonLuxburgBelkinBousquet2008",
+    "entry_type": "article",
+    "title": "Consistency of Spectral Clustering",
+    "authors": [
+      "von Luxburg, Ulrike",
+      "Belkin, Mikhail",
+      "Bousquet, Olivier"
+    ],
+    "year": "2008",
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/009053607000000640",
+    "arxiv_id": "0804.0678",
+    "sources": [
+      "own-clustering"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "vu2013fantope",
+    "entry_type": "inproceedings",
+    "title": "{Fantope Projection and Selection: A Near-Optimal Convex Relaxation of Sparse PCA}",
+    "authors": [
+      "Vu, Vincent Q",
+      "Cho, Juhee",
+      "Lei, Jing",
+      "Rohe, Karl"
+    ],
+    "year": "2013",
+    "venue": "{Advances in Neural Information Processing Systems}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "walker2004new",
+    "entry_type": "article",
+    "title": "New approaches to Bayesian consistency",
+    "authors": [
+      "Walker, Stephen G."
+    ],
+    "year": "2004",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": "math/0503672",
+    "sources": [
+      "own-combinatorial"
     ],
     "resolution": "api"
   },
@@ -2342,6 +8509,132 @@
     "resolution": null
   },
   {
+    "key": "winter2023machine",
+    "entry_type": "article",
+    "title": "{Machine Learning and the Future of Bayesian Computation}",
+    "authors": [
+      "Winter, Steven",
+      "Campbell, Trevor",
+      "Lin, Lizhen",
+      "Srivastava, Sanvesh",
+      "Dunson, David B"
+    ],
+    "year": "2023",
+    "venue": "arXiv Preprint arXiv:2304.11251",
+    "doi": null,
+    "arxiv_id": "2304.11251",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "wolfinger1993covariance",
+    "entry_type": "article",
+    "title": "{Covariance Structure Selection in General Mixed Models}",
+    "authors": [
+      "Wolfinger, Russ"
+    ],
+    "year": "1993",
+    "venue": "Communications in Statistics-Simulation and Computation",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "wolsey1999integer",
+    "entry_type": "book",
+    "title": "Integer and Combinatorial Optimization",
+    "authors": [
+      "Wolsey, Laurence A.",
+      "Nemhauser, George L."
+    ],
+    "year": "1999",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "xu2012robust",
+    "entry_type": "article",
+    "title": "{Robust PCA via Outlier Pursuit}",
+    "authors": [
+      "Xu, Huan",
+      "Caramanis, Constantine",
+      "Sanghavi, Sujay"
+    ],
+    "year": "2012",
+    "venue": "IEEE Transactions on Information Theory",
+    "doi": null,
+    "arxiv_id": "1010.4237",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "xu2015bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Variable Selection and Estimation for Group Lasso}",
+    "authors": [
+      "Xu, Xiaofan",
+      "Ghosh, Malay",
+      "others"
+    ],
+    "year": "2015",
+    "venue": "Bayesian Analysis",
+    "doi": null,
+    "arxiv_id": "1512.01013",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "xu2020bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Inference With the L1-Ball Prior: Solving Combinatorial Problems With Exact Zeros}",
+    "authors": [
+      "Xu, Maoran",
+      "Duan, Leo L"
+    ],
+    "year": "2023",
+    "venue": "Journal of the Royal Statistical Society: Series B (Statistical Methodology)",
+    "doi": null,
+    "arxiv_id": "2006.01340",
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "xu2021bayesian",
+    "entry_type": "article",
+    "title": "{Bayesian Inference Using the Proximal Mapping: Uncertainty Quantification Under Varying Dimensionality}",
+    "authors": [
+      "Xu, Maoran",
+      "Zhou, Hua",
+      "Hu, Yujie",
+      "Duan, Leo L"
+    ],
+    "year": "2023",
+    "venue": "Journal of the American Statistical Association (in press)",
+    "doi": null,
+    "arxiv_id": "2108.04851",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
     "key": "xu2024",
     "entry_type": "article",
     "title": "Normalized {L}aplacian eigenvalues of hypergraphs",
@@ -2359,6 +8652,60 @@
     "resolution": "api"
   },
   {
+    "key": "xue2012positive",
+    "entry_type": "article",
+    "title": "{Positive-Definite $\\Ell_1$-Penalized Estimation of Large Covariance Matrices}",
+    "authors": [
+      "Xue, Lingzhou",
+      "Ma, Shiqian",
+      "Zou, Hui"
+    ],
+    "year": "2012",
+    "venue": "Journal of the American Statistical Association",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "yang2016computational",
+    "entry_type": "article",
+    "title": "{On the Computational Complexity of High-Dimensional Bayesian Variable Selection}",
+    "authors": [
+      "Yang, Yun",
+      "Wainwright, Martin J",
+      "Jordan, Michael I"
+    ],
+    "year": "2016",
+    "venue": "The Annals of Statistics",
+    "doi": null,
+    "arxiv_id": "1505.07925",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "yuan2006model",
+    "entry_type": "article",
+    "title": "{Model Selection and Estimation in Regression With Grouped Variables}",
+    "authors": [
+      "Yuan, Ming",
+      "Lin, Yi"
+    ],
+    "year": "2006",
+    "venue": "Journal of the Royal Statistical Society: Series B (Statistical Methodology)",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
     "key": "zaslavsky1982",
     "entry_type": "article",
     "title": "Signed graphs",
@@ -2371,6 +8718,75 @@
     "arxiv_id": null,
     "sources": [
       "references"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "zellner1986assessing",
+    "entry_type": "article",
+    "title": "{On Assessing Prior Distributions and Bayesian Regression Analysis With $G$-Prior Distributions}",
+    "authors": [
+      "Zellner, Arnold"
+    ],
+    "year": "1986",
+    "venue": "Bayesian Inference and Decision Techniques",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "zhang2010nearly",
+    "entry_type": "article",
+    "title": "{Nearly Unbiased Variable Selection Under Minimax Concave Penalty}",
+    "authors": [
+      "Zhang, Cun-Hui"
+    ],
+    "year": "2010",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": "1002.4734",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "zhang2012continuous",
+    "entry_type": "article",
+    "title": "Continuous relaxations for discrete hamiltonian monte carlo",
+    "authors": [
+      "Zhang, Yichuan",
+      "Ghahramani, Zoubin",
+      "Storkey, Amos J",
+      "Sutton, Charles"
+    ],
+    "year": "2012",
+    "venue": "Advances in Neural Information Processing Systems",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr",
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "zhang2014sparse",
+    "entry_type": "article",
+    "title": "{Sparse Precision Matrix Estimation via Lasso Penalized D-Trace Loss}",
+    "authors": [
+      "Zhang, Teng",
+      "Zou, Hui"
+    ],
+    "year": "2014",
+    "venue": "Biometrika",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
     ],
     "resolution": null
   },
@@ -2412,6 +8828,78 @@
     "resolution": "api"
   },
   {
+    "key": "zhao2006grouped",
+    "entry_type": "article",
+    "title": "{Grouped and Hierarchical Model Selection Through Composite Absolute Penalties}",
+    "authors": [
+      "Zhao, Peng",
+      "Rocha, Guilherme",
+      "Yu, Bin"
+    ],
+    "year": "2006",
+    "venue": "{Department of Statistics, UC Berkeley, Tech. Rep}",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "zheng2025anticorrelation",
+    "entry_type": "article",
+    "title": "Gibbs Sampling using Anti-correlation Gaussian Data Augmentation, with Applications to L1-ball-type Models",
+    "authors": [
+      "Zheng, Yu",
+      "Duan, Leo L."
+    ],
+    "year": "2025",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "doi": null,
+    "arxiv_id": "2309.09371",
+    "sources": [
+      "own-papers"
+    ],
+    "resolution": "bib"
+  },
+  {
+    "key": "zheng2025combinatorial",
+    "entry_type": "misc",
+    "title": "Statistical Modeling of Combinatorial Response Data",
+    "authors": [
+      "Zheng, Yu",
+      "Ghosh, Malay",
+      "Duan, Leo L."
+    ],
+    "year": "2025",
+    "venue": null,
+    "doi": null,
+    "arxiv_id": "2504.11630",
+    "sources": [
+      "own-papers"
+    ],
+    "resolution": "bib"
+  },
+  {
+    "key": "zhengwu2023genetics",
+    "entry_type": "article",
+    "title": "{Genetic Underpinnings of Brain Structural Connectome for Young Adults}",
+    "authors": [
+      "Yize Zhao",
+      "Changgee Chang",
+      "Jingwen Zhang",
+      "Zhengwu Zhang"
+    ],
+    "year": "2023",
+    "venue": "Journal of the American Statistical Association (in press)",
+    "doi": "10.1080/01621459.2022.2156349",
+    "arxiv_id": "2212.00967",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
     "key": "zhou2006",
     "entry_type": "inproceedings",
     "title": "Learning with hypergraphs: clustering, classification, and embedding",
@@ -2428,5 +8916,83 @@
       "references"
     ],
     "resolution": null
+  },
+  {
+    "key": "zhu2014fusing",
+    "entry_type": "article",
+    "title": "{Fusing DTI and fMRI Data: A Survey of Methods and Applications}",
+    "authors": [
+      "Zhu, Dajiang",
+      "Zhang, Tuo",
+      "Jiang, Xi",
+      "Hu, Xintao",
+      "Chen, Hanbo",
+      "Yang, Ning",
+      "Lv, Jinglei",
+      "Han, Junwei",
+      "Guo, Lei",
+      "Liu, Tianming"
+    ],
+    "year": "2014",
+    "venue": "NeuroImage",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "zhu2020estimating",
+    "entry_type": "article",
+    "title": "{Estimating Road Network Accessibility During a Hurricane Evacuation: A Case Study of Hurricane Irma in Florida}",
+    "authors": [
+      "Zhu, Yi-Jie",
+      "Hu, Yujie",
+      "Collins, Jennifer M"
+    ],
+    "year": "2020",
+    "venue": "Transportation Research Part D: Transport and Environment",
+    "doi": null,
+    "arxiv_id": "2006.14137",
+    "sources": [
+      "own-combinatorial"
+    ],
+    "resolution": "api"
+  },
+  {
+    "key": "zou2005regularization",
+    "entry_type": "article",
+    "title": "{Regularization and Variable Selection via the Elastic Net}",
+    "authors": [
+      "Zou, Hui",
+      "Hastie, Trevor"
+    ],
+    "year": "2005",
+    "venue": "Journal of the Royal Statistical Society: Series B (Statistical Methodology)",
+    "doi": null,
+    "arxiv_id": null,
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": null
+  },
+  {
+    "key": "zou2006sparse",
+    "entry_type": "article",
+    "title": "{Sparse Principal Component Analysis}",
+    "authors": [
+      "Zou, Hui",
+      "Hastie, Trevor",
+      "Tibshirani, Robert"
+    ],
+    "year": "2006",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "doi": null,
+    "arxiv_id": "2208.08938",
+    "sources": [
+      "own-anticorr"
+    ],
+    "resolution": "api"
   }
 ]
